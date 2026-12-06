@@ -1,0 +1,86 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1780" height="1120" viewBox="0 0 1780 1120" font-family="DejaVu Sans, Arial, sans-serif">
+<rect width="1780" height="1120" fill="#FFFFFF"/>
+<defs><marker id="arrow" markerWidth="10" markerHeight="8" refX="9" refY="4" orient="auto" markerUnits="strokeWidth"><path d="M0,0 L10,4 L0,8 z" fill="#334155"/></marker><marker id="arrow-blue" markerWidth="10" markerHeight="8" refX="9" refY="4" orient="auto" markerUnits="strokeWidth"><path d="M0,0 L10,4 L0,8 z" fill="#1F6FEB"/></marker><marker id="arrow-gray" markerWidth="10" markerHeight="8" refX="9" refY="4" orient="auto" markerUnits="strokeWidth"><path d="M0,0 L10,4 L0,8 z" fill="#94A3B8"/></marker><marker id="diamond" markerWidth="12" markerHeight="12" refX="11" refY="6" orient="auto" markerUnits="strokeWidth"><path d="M0,6 L6,1 L12,6 L6,11 z" fill="#FFFFFF" stroke="#334155" stroke-width="1.2"/></marker><marker id="diamond-fill" markerWidth="12" markerHeight="12" refX="11" refY="6" orient="auto" markerUnits="strokeWidth"><path d="M0,6 L6,1 L12,6 L6,11 z" fill="#334155"/></marker><marker id="open-arrow" markerWidth="12" markerHeight="12" refX="10" refY="6" orient="auto" markerUnits="strokeWidth"><path d="M1,1 L10,6 L1,11" fill="none" stroke="#334155" stroke-width="1.4"/></marker></defs>
+<rect x="0" y="0" width="1780" height="74" rx="0" fill="#F1F5F9" stroke="none" stroke-width="0"/>
+<rect x="0" y="74" width="1780" height="2" rx="0" fill="#1F6FEB" stroke="none" stroke-width="0"/>
+<text x="40" y="44.92" font-family="DejaVu Sans" font-size="22" fill="#0F172A" text-anchor="start" font-weight="bold">Deployment Diagram</text>
+<text x="40" y="66.32" font-family="DejaVu Sans" font-size="12" fill="#475569" text-anchor="start">Single host Node runtime: browser client, Express API and embedded SQLite warehouse</text>
+<rect x="40" y="100" width="1700" height="700" rx="14" fill="#FBFCFE" stroke="#475569" stroke-width="2" stroke-dasharray="7,5"/>
+<text x="62" y="124.32" font-family="DejaVu Sans" font-size="12" fill="#0F172A" text-anchor="start" font-weight="bold">«device» Operator workstation</text>
+<rect x="90" y="160" width="520" height="420" rx="12" fill="#FFFFFF" stroke="#475569" stroke-width="2"/>
+<text x="112" y="184.32" font-family="DejaVu Sans" font-size="12" fill="#475569" text-anchor="start" font-weight="bold">«execution environment» Web browser</text>
+<rect x="120" y="210" width="460" height="330" rx="10" fill="#E8F1FB" stroke="#1F6FEB" stroke-width="2"/>
+<text x="142" y="234.32" font-family="DejaVu Sans" font-size="12" fill="#0F172A" text-anchor="start" font-weight="bold">«component» Presentation bundle</text>
+<rect x="142" y="258" width="416" height="30" rx="6" fill="#FFFFFF" stroke="#93C5FD" stroke-width="1"/>
+<text x="154" y="274.6" font-family="DejaVu Sans Mono" font-size="10" fill="#334155" text-anchor="start">index.html · shell and navigation</text>
+<rect x="142" y="296" width="416" height="30" rx="6" fill="#FFFFFF" stroke="#93C5FD" stroke-width="1"/>
+<text x="154" y="312.6" font-family="DejaVu Sans Mono" font-size="10" fill="#334155" text-anchor="start">charts.js · SVG chart renderer</text>
+<rect x="142" y="334" width="416" height="30" rx="6" fill="#FFFFFF" stroke="#93C5FD" stroke-width="1"/>
+<text x="154" y="350.6" font-family="DejaVu Sans Mono" font-size="10" fill="#334155" text-anchor="start">api.js · fetch wrapper</text>
+<rect x="142" y="372" width="416" height="30" rx="6" fill="#FFFFFF" stroke="#93C5FD" stroke-width="1"/>
+<text x="154" y="388.6" font-family="DejaVu Sans Mono" font-size="10" fill="#334155" text-anchor="start">app.js · router, layout, toast, modal</text>
+<rect x="142" y="410" width="416" height="30" rx="6" fill="#FFFFFF" stroke="#93C5FD" stroke-width="1"/>
+<text x="154" y="426.6" font-family="DejaVu Sans Mono" font-size="10" fill="#334155" text-anchor="start">pages/*.js · eight screen modules</text>
+<rect x="142" y="448" width="416" height="30" rx="6" fill="#FFFFFF" stroke="#93C5FD" stroke-width="1"/>
+<text x="154" y="464.6" font-family="DejaVu Sans Mono" font-size="10" fill="#334155" text-anchor="start">styles.css · design system</text>
+<text x="120" y="564.6" font-family="DejaVu Sans" font-size="10" fill="#475569" text-anchor="start">Served as static assets, no build step</text>
+<line x1="610" y1="370" x2="760" y2="370" stroke="#1F6FEB" stroke-width="1.5"/>
+<polygon points="760,370 751,373 751,366" fill="#1F6FEB" stroke="#1F6FEB" stroke-width="0.6"/>
+<rect x="643" y="352" width="83" height="17" rx="0" fill="#FFFFFF" stroke="none" stroke-width="0"/>
+<text x="647.5" y="363.46" font-family="DejaVu Sans" font-size="11" fill="#1F6FEB" text-anchor="start">HTTPS / JSON</text>
+<text x="612" y="394.6" font-family="DejaVu Sans" font-size="10" fill="#94A3B8" text-anchor="start">localhost:4321</text>
+<rect x="760" y="130" width="940" height="640" rx="12" fill="#FFFFFF" stroke="#0F172A" stroke-width="2"/>
+<text x="782" y="154.32" font-family="DejaVu Sans" font-size="12" fill="#0F172A" text-anchor="start" font-weight="bold">«device» Application server · Node.js 18 or newer</text>
+<rect x="790" y="185" width="880" height="250" rx="10" fill="#F1EBFB" stroke="#6D28D9" stroke-width="2"/>
+<text x="812" y="209.32" font-family="DejaVu Sans" font-size="12" fill="#0F172A" text-anchor="start" font-weight="bold">«component» Express REST API</text>
+<rect x="812" y="230" width="836" height="28" rx="6" fill="#FFFFFF" stroke="#C4B5FD" stroke-width="1"/>
+<text x="824" y="245.6" font-family="DejaVu Sans Mono" font-size="10" fill="#334155" text-anchor="start">GET  /api/health · /api/overview · /api/insights</text>
+<rect x="812" y="264" width="836" height="28" rx="6" fill="#FFFFFF" stroke="#C4B5FD" stroke-width="1"/>
+<text x="824" y="279.6" font-family="DejaVu Sans Mono" font-size="10" fill="#334155" text-anchor="start">GET  /api/schema · /api/lineage · /api/quality</text>
+<rect x="812" y="298" width="836" height="28" rx="6" fill="#FFFFFF" stroke="#C4B5FD" stroke-width="1"/>
+<text x="824" y="313.6" font-family="DejaVu Sans Mono" font-size="10" fill="#334155" text-anchor="start">POST /api/etl/run · /api/warehouse/rebuild</text>
+<rect x="812" y="332" width="836" height="28" rx="6" fill="#FFFFFF" stroke="#C4B5FD" stroke-width="1"/>
+<text x="824" y="347.6" font-family="DejaVu Sans Mono" font-size="10" fill="#334155" text-anchor="start">POST /api/cubes/query · GET /api/cubes/:key/drill</text>
+<rect x="812" y="366" width="836" height="28" rx="6" fill="#FFFFFF" stroke="#C4B5FD" stroke-width="1"/>
+<text x="824" y="381.6" font-family="DejaVu Sans Mono" font-size="10" fill="#334155" text-anchor="start">GET  /api/students · /api/students/:code</text>
+<rect x="812" y="400" width="836" height="28" rx="6" fill="#FFFFFF" stroke="#C4B5FD" stroke-width="1"/>
+<text x="824" y="415.6" font-family="DejaVu Sans Mono" font-size="10" fill="#334155" text-anchor="start">POST /api/sql · GET /api/sample-queries</text>
+<rect x="790" y="455" width="430" height="290" rx="10" fill="#E6F4F1" stroke="#0F766E" stroke-width="2"/>
+<text x="812" y="479.32" font-family="DejaVu Sans" font-size="12" fill="#0F172A" text-anchor="start" font-weight="bold">«component» Domain services</text>
+<rect x="812" y="500" width="386" height="34" rx="6" fill="#FFFFFF" stroke="#5EEAD4" stroke-width="1"/>
+<text x="824" y="517.6" font-family="DejaVu Sans Mono" font-size="10" fill="#334155" text-anchor="start">analytics.js · KPI and findings</text>
+<rect x="812" y="546" width="386" height="34" rx="6" fill="#FFFFFF" stroke="#5EEAD4" stroke-width="1"/>
+<text x="824" y="563.6" font-family="DejaVu Sans Mono" font-size="10" fill="#334155" text-anchor="start">olap.js · cubes, measures, axes</text>
+<rect x="812" y="592" width="386" height="34" rx="6" fill="#FFFFFF" stroke="#5EEAD4" stroke-width="1"/>
+<text x="824" y="609.6" font-family="DejaVu Sans Mono" font-size="10" fill="#334155" text-anchor="start">etl.js · 6 stage pipeline</text>
+<rect x="812" y="638" width="386" height="34" rx="6" fill="#FFFFFF" stroke="#5EEAD4" stroke-width="1"/>
+<text x="824" y="655.6" font-family="DejaVu Sans Mono" font-size="10" fill="#334155" text-anchor="start">seed.js · source layer generator</text>
+<rect x="812" y="684" width="386" height="34" rx="6" fill="#FFFFFF" stroke="#5EEAD4" stroke-width="1"/>
+<text x="824" y="701.6" font-family="DejaVu Sans Mono" font-size="10" fill="#334155" text-anchor="start">util.js · casting and rounding</text>
+<rect x="1240" y="455" width="430" height="290" rx="10" fill="#FEF3E2" stroke="#B45309" stroke-width="2"/>
+<text x="1262" y="479.32" font-family="DejaVu Sans" font-size="12" fill="#0F172A" text-anchor="start" font-weight="bold">«component» Warehouse storage</text>
+<rect x="1262" y="500" width="386" height="34" rx="6" fill="#FFFFFF" stroke="#FCD34D" stroke-width="1"/>
+<text x="1274" y="517.6" font-family="DejaVu Sans Mono" font-size="10" fill="#334155" text-anchor="start">schema.sql · 33 tables</text>
+<rect x="1262" y="546" width="386" height="34" rx="6" fill="#FFFFFF" stroke="#FCD34D" stroke-width="1"/>
+<text x="1274" y="563.6" font-family="DejaVu Sans Mono" font-size="10" fill="#334155" text-anchor="start">warehouse.sqlite · persisted file</text>
+<rect x="1262" y="592" width="386" height="34" rx="6" fill="#FFFFFF" stroke="#FCD34D" stroke-width="1"/>
+<text x="1274" y="609.6" font-family="DejaVu Sans Mono" font-size="10" fill="#334155" text-anchor="start">source layer · 10 tables</text>
+<rect x="1262" y="638" width="386" height="34" rx="6" fill="#FFFFFF" stroke="#FCD34D" stroke-width="1"/>
+<text x="1274" y="655.6" font-family="DejaVu Sans Mono" font-size="10" fill="#334155" text-anchor="start">staging layer · 10 tables</text>
+<rect x="1262" y="684" width="386" height="34" rx="6" fill="#FFFFFF" stroke="#FCD34D" stroke-width="1"/>
+<text x="1274" y="701.6" font-family="DejaVu Sans Mono" font-size="10" fill="#334155" text-anchor="start">dimensions 7 · facts 4 · aggs 3</text>
+<line x1="1222" y1="600" x2="1240" y2="600" stroke="#B45309" stroke-width="1.5"/>
+<polygon points="1240,600 1231,603 1231,596" fill="#B45309" stroke="#B45309" stroke-width="0.6"/>
+<line x1="785" y1="560" x2="790" y2="500" stroke="#B45309" stroke-width="1.5"/>
+<polygon points="790,500 792,508 785,507" fill="#B45309" stroke="#B45309" stroke-width="0.6"/>
+<rect x="90" y="850" width="1610" height="130" rx="10" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="1"/>
+<text x="112" y="874.32" font-family="DejaVu Sans" font-size="12" fill="#0F172A" text-anchor="start" font-weight="bold">«artifacts» Runtime contracts</text>
+<text x="132" y="905.46" font-family="DejaVu Sans" font-size="11" fill="#0F172A" text-anchor="start" font-weight="bold">•  Port 4321 bound to 0.0.0.0</text>
+<text x="152" y="922.6" font-family="DejaVu Sans" font-size="10" fill="#475569" text-anchor="start">reachable from the workstation and preview proxies</text>
+<text x="932" y="905.46" font-family="DejaVu Sans" font-size="11" fill="#0F172A" text-anchor="start" font-weight="bold">•  No external database</text>
+<text x="952" y="922.6" font-family="DejaVu Sans" font-size="10" fill="#475569" text-anchor="start">sql.js compiles SQLite to WebAssembly inside the Node process</text>
+<text x="132" y="945.46" font-family="DejaVu Sans" font-size="11" fill="#0F172A" text-anchor="start" font-weight="bold">•  State persisted to disk</text>
+<text x="152" y="962.6" font-family="DejaVu Sans" font-size="10" fill="#475569" text-anchor="start">warehouse.sqlite written after every successful run</text>
+<text x="932" y="945.46" font-family="DejaVu Sans" font-size="11" fill="#0F172A" text-anchor="start" font-weight="bold">•  Deterministic bootstrap</text>
+<text x="952" y="962.6" font-family="DejaVu Sans" font-size="10" fill="#475569" text-anchor="start">first start seeds sources, runs the pipeline and signs off quality</text>
+</svg>

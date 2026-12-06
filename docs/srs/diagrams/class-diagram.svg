@@ -1,0 +1,303 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1840" height="1330" viewBox="0 0 1840 1330" font-family="DejaVu Sans, Arial, sans-serif">
+<rect width="1840" height="1330" fill="#FFFFFF"/>
+<defs><marker id="arrow" markerWidth="10" markerHeight="8" refX="9" refY="4" orient="auto" markerUnits="strokeWidth"><path d="M0,0 L10,4 L0,8 z" fill="#334155"/></marker><marker id="arrow-blue" markerWidth="10" markerHeight="8" refX="9" refY="4" orient="auto" markerUnits="strokeWidth"><path d="M0,0 L10,4 L0,8 z" fill="#1F6FEB"/></marker><marker id="arrow-gray" markerWidth="10" markerHeight="8" refX="9" refY="4" orient="auto" markerUnits="strokeWidth"><path d="M0,0 L10,4 L0,8 z" fill="#94A3B8"/></marker><marker id="diamond" markerWidth="12" markerHeight="12" refX="11" refY="6" orient="auto" markerUnits="strokeWidth"><path d="M0,6 L6,1 L12,6 L6,11 z" fill="#FFFFFF" stroke="#334155" stroke-width="1.2"/></marker><marker id="diamond-fill" markerWidth="12" markerHeight="12" refX="11" refY="6" orient="auto" markerUnits="strokeWidth"><path d="M0,6 L6,1 L12,6 L6,11 z" fill="#334155"/></marker><marker id="open-arrow" markerWidth="12" markerHeight="12" refX="10" refY="6" orient="auto" markerUnits="strokeWidth"><path d="M1,1 L10,6 L1,11" fill="none" stroke="#334155" stroke-width="1.4"/></marker></defs>
+<rect x="0" y="0" width="1840" height="74" rx="0" fill="#F1F5F9" stroke="none" stroke-width="0"/>
+<rect x="0" y="74" width="1840" height="2" rx="0" fill="#1F6FEB" stroke="none" stroke-width="0"/>
+<text x="40" y="44.92" font-family="DejaVu Sans" font-size="22" fill="#0F172A" text-anchor="start" font-weight="bold">Class Diagram</text>
+<text x="40" y="66.32" font-family="DejaVu Sans" font-size="12" fill="#475569" text-anchor="start">Domain model of the warehouse: entities, services and their relationships</text>
+<rect x="60" y="118" width="310" height="304" rx="8" fill="#FFFFFF" stroke="#1F6FEB" stroke-width="2"/>
+<rect x="60" y="118" width="310" height="46" rx="8" fill="#E8F1FB" stroke="#1F6FEB" stroke-width="2"/>
+<rect x="60" y="154" width="310" height="10" rx="0" fill="#E8F1FB" stroke="none" stroke-width="0"/>
+<text x="72" y="133.74" font-family="DejaVu Sans" font-size="9" fill="#1F6FEB" text-anchor="start" font-weight="bold">entity · dim_student</text>
+<text x="72" y="152.04" font-family="DejaVu Sans" font-size="14" fill="#0F172A" text-anchor="start" font-weight="bold">Student</text>
+<text x="72" y="180.6" font-family="DejaVu Sans Mono" font-size="10" fill="#475569" text-anchor="start">student_key : int</text>
+<text x="72" y="199.6" font-family="DejaVu Sans Mono" font-size="10" fill="#475569" text-anchor="start">student_code : string</text>
+<text x="72" y="218.6" font-family="DejaVu Sans Mono" font-size="10" fill="#475569" text-anchor="start">level : int</text>
+<text x="72" y="237.6" font-family="DejaVu Sans Mono" font-size="10" fill="#475569" text-anchor="start">city : string</text>
+<text x="72" y="256.6" font-family="DejaVu Sans Mono" font-size="10" fill="#475569" text-anchor="start">status : string</text>
+<text x="72" y="275.6" font-family="DejaVu Sans Mono" font-size="10" fill="#475569" text-anchor="start">department_key : int</text>
+<text x="72" y="294.6" font-family="DejaVu Sans Mono" font-size="10" fill="#475569" text-anchor="start">version_no : int</text>
+<text x="72" y="313.6" font-family="DejaVu Sans Mono" font-size="10" fill="#475569" text-anchor="start">valid_from : date</text>
+<text x="72" y="332.6" font-family="DejaVu Sans Mono" font-size="10" fill="#475569" text-anchor="start">valid_to : date</text>
+<text x="72" y="351.6" font-family="DejaVu Sans Mono" font-size="10" fill="#475569" text-anchor="start">is_current : bool</text>
+<line x1="68" y1="366" x2="362" y2="366" stroke="#CBD5E1" stroke-width="1"/>
+<text x="72" y="382.6" font-family="DejaVu Sans Mono" font-size="10" fill="#334155" text-anchor="start">currentVersion() : Student</text>
+<text x="72" y="401.6" font-family="DejaVu Sans Mono" font-size="10" fill="#334155" text-anchor="start">versionAt(date) : Student</text>
+<rect x="60" y="600" width="310" height="209" rx="8" fill="#FFFFFF" stroke="#1F6FEB" stroke-width="2"/>
+<rect x="60" y="600" width="310" height="46" rx="8" fill="#E8F1FB" stroke="#1F6FEB" stroke-width="2"/>
+<rect x="60" y="636" width="310" height="10" rx="0" fill="#E8F1FB" stroke="none" stroke-width="0"/>
+<text x="72" y="615.74" font-family="DejaVu Sans" font-size="9" fill="#1F6FEB" text-anchor="start" font-weight="bold">entity · dim_course</text>
+<text x="72" y="634.04" font-family="DejaVu Sans" font-size="14" fill="#0F172A" text-anchor="start" font-weight="bold">Course</text>
+<text x="72" y="662.6" font-family="DejaVu Sans Mono" font-size="10" fill="#475569" text-anchor="start">course_key : int</text>
+<text x="72" y="681.6" font-family="DejaVu Sans Mono" font-size="10" fill="#475569" text-anchor="start">course_code : string</text>
+<text x="72" y="700.6" font-family="DejaVu Sans Mono" font-size="10" fill="#475569" text-anchor="start">course_name : string</text>
+<text x="72" y="719.6" font-family="DejaVu Sans Mono" font-size="10" fill="#475569" text-anchor="start">credit_hours : int</text>
+<text x="72" y="738.6" font-family="DejaVu Sans Mono" font-size="10" fill="#475569" text-anchor="start">course_level : int</text>
+<text x="72" y="757.6" font-family="DejaVu Sans Mono" font-size="10" fill="#475569" text-anchor="start">department_key : int</text>
+<line x1="68" y1="772" x2="362" y2="772" stroke="#CBD5E1" stroke-width="1"/>
+<text x="72" y="788.6" font-family="DejaVu Sans Mono" font-size="10" fill="#334155" text-anchor="start">health() : CourseHealth</text>
+<rect x="60" y="890" width="310" height="171" rx="8" fill="#FFFFFF" stroke="#1F6FEB" stroke-width="2"/>
+<rect x="60" y="890" width="310" height="46" rx="8" fill="#E8F1FB" stroke="#1F6FEB" stroke-width="2"/>
+<rect x="60" y="926" width="310" height="10" rx="0" fill="#E8F1FB" stroke="none" stroke-width="0"/>
+<text x="72" y="905.74" font-family="DejaVu Sans" font-size="9" fill="#1F6FEB" text-anchor="start" font-weight="bold">entity · dim_department</text>
+<text x="72" y="924.04" font-family="DejaVu Sans" font-size="14" fill="#0F172A" text-anchor="start" font-weight="bold">Department</text>
+<text x="72" y="952.6" font-family="DejaVu Sans Mono" font-size="10" fill="#475569" text-anchor="start">department_key : int</text>
+<text x="72" y="971.6" font-family="DejaVu Sans Mono" font-size="10" fill="#475569" text-anchor="start">department_code : string</text>
+<text x="72" y="990.6" font-family="DejaVu Sans Mono" font-size="10" fill="#475569" text-anchor="start">department_name : string</text>
+<text x="72" y="1009.6" font-family="DejaVu Sans Mono" font-size="10" fill="#475569" text-anchor="start">faculty : string</text>
+<line x1="68" y1="1024" x2="362" y2="1024" stroke="#CBD5E1" stroke-width="1"/>
+<text x="72" y="1040.6" font-family="DejaVu Sans Mono" font-size="10" fill="#334155" text-anchor="start">busRow() : BusMatrixRow</text>
+<rect x="470" y="118" width="310" height="209" rx="8" fill="#FFFFFF" stroke="#1F6FEB" stroke-width="2"/>
+<rect x="470" y="118" width="310" height="46" rx="8" fill="#E8F1FB" stroke="#1F6FEB" stroke-width="2"/>
+<rect x="470" y="154" width="310" height="10" rx="0" fill="#E8F1FB" stroke="none" stroke-width="0"/>
+<text x="482" y="133.74" font-family="DejaVu Sans" font-size="9" fill="#1F6FEB" text-anchor="start" font-weight="bold">entity · dim_term</text>
+<text x="482" y="152.04" font-family="DejaVu Sans" font-size="14" fill="#0F172A" text-anchor="start" font-weight="bold">Term</text>
+<text x="482" y="180.6" font-family="DejaVu Sans Mono" font-size="10" fill="#475569" text-anchor="start">term_key : int</text>
+<text x="482" y="199.6" font-family="DejaVu Sans Mono" font-size="10" fill="#475569" text-anchor="start">term_code : string</text>
+<text x="482" y="218.6" font-family="DejaVu Sans Mono" font-size="10" fill="#475569" text-anchor="start">semester : string</text>
+<text x="482" y="237.6" font-family="DejaVu Sans Mono" font-size="10" fill="#475569" text-anchor="start">academic_year : string</text>
+<text x="482" y="256.6" font-family="DejaVu Sans Mono" font-size="10" fill="#475569" text-anchor="start">start_date : date</text>
+<text x="482" y="275.6" font-family="DejaVu Sans Mono" font-size="10" fill="#475569" text-anchor="start">end_date : date</text>
+<line x1="478" y1="290" x2="772" y2="290" stroke="#CBD5E1" stroke-width="1"/>
+<text x="482" y="306.6" font-family="DejaVu Sans Mono" font-size="10" fill="#334155" text-anchor="start">order() : int</text>
+<rect x="470" y="400" width="310" height="228" rx="8" fill="#FFFFFF" stroke="#1F6FEB" stroke-width="2"/>
+<rect x="470" y="400" width="310" height="46" rx="8" fill="#E8F1FB" stroke="#1F6FEB" stroke-width="2"/>
+<rect x="470" y="436" width="310" height="10" rx="0" fill="#E8F1FB" stroke="none" stroke-width="0"/>
+<text x="482" y="415.74" font-family="DejaVu Sans" font-size="9" fill="#1F6FEB" text-anchor="start" font-weight="bold">entity · dim_date</text>
+<text x="482" y="434.04" font-family="DejaVu Sans" font-size="14" fill="#0F172A" text-anchor="start" font-weight="bold">CalendarDate</text>
+<text x="482" y="462.6" font-family="DejaVu Sans Mono" font-size="10" fill="#475569" text-anchor="start">date_key : int</text>
+<text x="482" y="481.6" font-family="DejaVu Sans Mono" font-size="10" fill="#475569" text-anchor="start">full_date : date</text>
+<text x="482" y="500.6" font-family="DejaVu Sans Mono" font-size="10" fill="#475569" text-anchor="start">year : int</text>
+<text x="482" y="519.6" font-family="DejaVu Sans Mono" font-size="10" fill="#475569" text-anchor="start">quarter : int</text>
+<text x="482" y="538.6" font-family="DejaVu Sans Mono" font-size="10" fill="#475569" text-anchor="start">month_name : string</text>
+<text x="482" y="557.6" font-family="DejaVu Sans Mono" font-size="10" fill="#475569" text-anchor="start">semester : string</text>
+<text x="482" y="576.6" font-family="DejaVu Sans Mono" font-size="10" fill="#475569" text-anchor="start">is_weekend : bool</text>
+<line x1="478" y1="591" x2="772" y2="591" stroke="#CBD5E1" stroke-width="1"/>
+<text x="482" y="607.6" font-family="DejaVu Sans Mono" font-size="10" fill="#334155" text-anchor="start">academicYear() : string</text>
+<rect x="470" y="690" width="310" height="190" rx="8" fill="#FFFFFF" stroke="#1F6FEB" stroke-width="2"/>
+<rect x="470" y="690" width="310" height="46" rx="8" fill="#E8F1FB" stroke="#1F6FEB" stroke-width="2"/>
+<rect x="470" y="726" width="310" height="10" rx="0" fill="#E8F1FB" stroke="none" stroke-width="0"/>
+<text x="482" y="705.74" font-family="DejaVu Sans" font-size="9" fill="#1F6FEB" text-anchor="start" font-weight="bold">entity · dim_instructor</text>
+<text x="482" y="724.04" font-family="DejaVu Sans" font-size="14" fill="#0F172A" text-anchor="start" font-weight="bold">Instructor</text>
+<text x="482" y="752.6" font-family="DejaVu Sans Mono" font-size="10" fill="#475569" text-anchor="start">instructor_key : int</text>
+<text x="482" y="771.6" font-family="DejaVu Sans Mono" font-size="10" fill="#475569" text-anchor="start">instructor_code : string</text>
+<text x="482" y="790.6" font-family="DejaVu Sans Mono" font-size="10" fill="#475569" text-anchor="start">full_name : string</text>
+<text x="482" y="809.6" font-family="DejaVu Sans Mono" font-size="10" fill="#475569" text-anchor="start">title : string</text>
+<text x="482" y="828.6" font-family="DejaVu Sans Mono" font-size="10" fill="#475569" text-anchor="start">department_key : int</text>
+<line x1="478" y1="843" x2="772" y2="843" stroke="#CBD5E1" stroke-width="1"/>
+<text x="482" y="859.6" font-family="DejaVu Sans Mono" font-size="10" fill="#334155" text-anchor="start">performance() : InstructorMetric</text>
+<rect x="470" y="950" width="310" height="209" rx="8" fill="#FFFFFF" stroke="#1F6FEB" stroke-width="2"/>
+<rect x="470" y="950" width="310" height="46" rx="8" fill="#E8F1FB" stroke="#1F6FEB" stroke-width="2"/>
+<rect x="470" y="986" width="310" height="10" rx="0" fill="#E8F1FB" stroke="none" stroke-width="0"/>
+<text x="482" y="965.74" font-family="DejaVu Sans" font-size="9" fill="#1F6FEB" text-anchor="start" font-weight="bold">entity · dim_grade_scale</text>
+<text x="482" y="984.04" font-family="DejaVu Sans" font-size="14" fill="#0F172A" text-anchor="start" font-weight="bold">GradeScale</text>
+<text x="482" y="1012.6" font-family="DejaVu Sans Mono" font-size="10" fill="#475569" text-anchor="start">grade_key : int</text>
+<text x="482" y="1031.6" font-family="DejaVu Sans Mono" font-size="10" fill="#475569" text-anchor="start">letter : string</text>
+<text x="482" y="1050.6" font-family="DejaVu Sans Mono" font-size="10" fill="#475569" text-anchor="start">min_score : float</text>
+<text x="482" y="1069.6" font-family="DejaVu Sans Mono" font-size="10" fill="#475569" text-anchor="start">max_score : float</text>
+<text x="482" y="1088.6" font-family="DejaVu Sans Mono" font-size="10" fill="#475569" text-anchor="start">points : float</text>
+<text x="482" y="1107.6" font-family="DejaVu Sans Mono" font-size="10" fill="#475569" text-anchor="start">classification : string</text>
+<line x1="478" y1="1122" x2="772" y2="1122" stroke="#CBD5E1" stroke-width="1"/>
+<text x="482" y="1138.6" font-family="DejaVu Sans Mono" font-size="10" fill="#334155" text-anchor="start">resolve(score) : string</text>
+<rect x="920" y="118" width="310" height="190" rx="8" fill="#FFFFFF" stroke="#1F6FEB" stroke-width="2"/>
+<rect x="920" y="118" width="310" height="46" rx="8" fill="#E8F1FB" stroke="#1F6FEB" stroke-width="2"/>
+<rect x="920" y="154" width="310" height="10" rx="0" fill="#E8F1FB" stroke="none" stroke-width="0"/>
+<text x="932" y="133.74" font-family="DejaVu Sans" font-size="9" fill="#1F6FEB" text-anchor="start" font-weight="bold">abstract</text>
+<text x="932" y="152.04" font-family="DejaVu Sans" font-size="14" fill="#0F172A" text-anchor="start" font-weight="bold">FactTable</text>
+<text x="932" y="180.6" font-family="DejaVu Sans Mono" font-size="10" fill="#475569" text-anchor="start">name : string</text>
+<text x="932" y="199.6" font-family="DejaVu Sans Mono" font-size="10" fill="#475569" text-anchor="start">grain : string</text>
+<text x="932" y="218.6" font-family="DejaVu Sans Mono" font-size="10" fill="#475569" text-anchor="start">measures : list</text>
+<text x="932" y="237.6" font-family="DejaVu Sans Mono" font-size="10" fill="#475569" text-anchor="start">keys : list</text>
+<line x1="928" y1="252" x2="1222" y2="252" stroke="#CBD5E1" stroke-width="1"/>
+<text x="932" y="268.6" font-family="DejaVu Sans Mono" font-size="10" fill="#334155" text-anchor="start">aggregate(axis, slice) : ResultSet</text>
+<text x="932" y="287.6" font-family="DejaVu Sans Mono" font-size="10" fill="#334155" text-anchor="start">validate() : CheckResult</text>
+<rect x="920" y="330" width="310" height="171" rx="8" fill="#FFFFFF" stroke="#1F6FEB" stroke-width="2"/>
+<rect x="920" y="330" width="310" height="46" rx="8" fill="#E8F1FB" stroke="#1F6FEB" stroke-width="2"/>
+<rect x="920" y="366" width="310" height="10" rx="0" fill="#E8F1FB" stroke="none" stroke-width="0"/>
+<text x="932" y="345.74" font-family="DejaVu Sans" font-size="9" fill="#1F6FEB" text-anchor="start" font-weight="bold">entity · fact_enrollment</text>
+<text x="932" y="364.04" font-family="DejaVu Sans" font-size="14" fill="#0F172A" text-anchor="start" font-weight="bold">EnrollmentFact</text>
+<text x="932" y="392.6" font-family="DejaVu Sans Mono" font-size="10" fill="#475569" text-anchor="start">credit_hours : int</text>
+<text x="932" y="411.6" font-family="DejaVu Sans Mono" font-size="10" fill="#475569" text-anchor="start">sessions_total : int</text>
+<text x="932" y="430.6" font-family="DejaVu Sans Mono" font-size="10" fill="#475569" text-anchor="start">sessions_attended : int</text>
+<text x="932" y="449.6" font-family="DejaVu Sans Mono" font-size="10" fill="#475569" text-anchor="start">attendance_rate : float</text>
+<line x1="928" y1="464" x2="1222" y2="464" stroke="#CBD5E1" stroke-width="1"/>
+<text x="932" y="480.6" font-family="DejaVu Sans Mono" font-size="10" fill="#334155" text-anchor="start">attendanceBand() : string</text>
+<rect x="920" y="520" width="310" height="190" rx="8" fill="#FFFFFF" stroke="#1F6FEB" stroke-width="2"/>
+<rect x="920" y="520" width="310" height="46" rx="8" fill="#E8F1FB" stroke="#1F6FEB" stroke-width="2"/>
+<rect x="920" y="556" width="310" height="10" rx="0" fill="#E8F1FB" stroke="none" stroke-width="0"/>
+<text x="932" y="535.74" font-family="DejaVu Sans" font-size="9" fill="#1F6FEB" text-anchor="start" font-weight="bold">entity · fact_grade</text>
+<text x="932" y="554.04" font-family="DejaVu Sans" font-size="14" fill="#0F172A" text-anchor="start" font-weight="bold">GradeFact</text>
+<text x="932" y="582.6" font-family="DejaVu Sans Mono" font-size="10" fill="#475569" text-anchor="start">score : float</text>
+<text x="932" y="601.6" font-family="DejaVu Sans Mono" font-size="10" fill="#475569" text-anchor="start">attempt_no : int</text>
+<text x="932" y="620.6" font-family="DejaVu Sans Mono" font-size="10" fill="#475569" text-anchor="start">passed : bool</text>
+<text x="932" y="639.6" font-family="DejaVu Sans Mono" font-size="10" fill="#475569" text-anchor="start">on_time : bool</text>
+<text x="932" y="658.6" font-family="DejaVu Sans Mono" font-size="10" fill="#475569" text-anchor="start">grade_letter_key : int</text>
+<line x1="928" y1="673" x2="1222" y2="673" stroke="#CBD5E1" stroke-width="1"/>
+<text x="932" y="689.6" font-family="DejaVu Sans Mono" font-size="10" fill="#334155" text-anchor="start">isPass() : bool</text>
+<rect x="920" y="700" width="310" height="133" rx="8" fill="#FFFFFF" stroke="#1F6FEB" stroke-width="2"/>
+<rect x="920" y="700" width="310" height="46" rx="8" fill="#E8F1FB" stroke="#1F6FEB" stroke-width="2"/>
+<rect x="920" y="736" width="310" height="10" rx="0" fill="#E8F1FB" stroke="none" stroke-width="0"/>
+<text x="932" y="715.74" font-family="DejaVu Sans" font-size="9" fill="#1F6FEB" text-anchor="start" font-weight="bold">entity · fact_attendance</text>
+<text x="932" y="734.04" font-family="DejaVu Sans" font-size="14" fill="#0F172A" text-anchor="start" font-weight="bold">AttendanceFact</text>
+<text x="932" y="762.6" font-family="DejaVu Sans Mono" font-size="10" fill="#475569" text-anchor="start">session_no : int</text>
+<text x="932" y="781.6" font-family="DejaVu Sans Mono" font-size="10" fill="#475569" text-anchor="start">attended : bool</text>
+<line x1="928" y1="796" x2="1222" y2="796" stroke="#CBD5E1" stroke-width="1"/>
+<text x="932" y="812.6" font-family="DejaVu Sans Mono" font-size="10" fill="#334155" text-anchor="start">binarise() : bool</text>
+<rect x="920" y="850" width="310" height="152" rx="8" fill="#FFFFFF" stroke="#1F6FEB" stroke-width="2"/>
+<rect x="920" y="850" width="310" height="46" rx="8" fill="#E8F1FB" stroke="#1F6FEB" stroke-width="2"/>
+<rect x="920" y="886" width="310" height="10" rx="0" fill="#E8F1FB" stroke="none" stroke-width="0"/>
+<text x="932" y="865.74" font-family="DejaVu Sans" font-size="9" fill="#1F6FEB" text-anchor="start" font-weight="bold">entity · fact_graduation</text>
+<text x="932" y="884.04" font-family="DejaVu Sans" font-size="14" fill="#0F172A" text-anchor="start" font-weight="bold">GraduationFact</text>
+<text x="932" y="912.6" font-family="DejaVu Sans Mono" font-size="10" fill="#475569" text-anchor="start">years_to_graduate : float</text>
+<text x="932" y="931.6" font-family="DejaVu Sans Mono" font-size="10" fill="#475569" text-anchor="start">final_gpa : float</text>
+<text x="932" y="950.6" font-family="DejaVu Sans Mono" font-size="10" fill="#475569" text-anchor="start">honor_flag : bool</text>
+<line x1="928" y1="965" x2="1222" y2="965" stroke="#CBD5E1" stroke-width="1"/>
+<text x="932" y="981.6" font-family="DejaVu Sans Mono" font-size="10" fill="#334155" text-anchor="start">isHonors() : bool</text>
+<rect x="920" y="1000" width="310" height="209" rx="8" fill="#FFFFFF" stroke="#1F6FEB" stroke-width="2"/>
+<rect x="920" y="1000" width="310" height="46" rx="8" fill="#E8F1FB" stroke="#1F6FEB" stroke-width="2"/>
+<rect x="920" y="1036" width="310" height="10" rx="0" fill="#E8F1FB" stroke="none" stroke-width="0"/>
+<text x="932" y="1015.74" font-family="DejaVu Sans" font-size="9" fill="#1F6FEB" text-anchor="start" font-weight="bold">entity · agg_*</text>
+<text x="932" y="1034.04" font-family="DejaVu Sans" font-size="14" fill="#0F172A" text-anchor="start" font-weight="bold">AggregateTable</text>
+<text x="932" y="1062.6" font-family="DejaVu Sans Mono" font-size="10" fill="#475569" text-anchor="start">term_key : int</text>
+<text x="932" y="1081.6" font-family="DejaVu Sans Mono" font-size="10" fill="#475569" text-anchor="start">department_key : int</text>
+<text x="932" y="1100.6" font-family="DejaVu Sans Mono" font-size="10" fill="#475569" text-anchor="start">students : int</text>
+<text x="932" y="1119.6" font-family="DejaVu Sans Mono" font-size="10" fill="#475569" text-anchor="start">exams : int</text>
+<text x="932" y="1138.6" font-family="DejaVu Sans Mono" font-size="10" fill="#475569" text-anchor="start">avg_score : float</text>
+<text x="932" y="1157.6" font-family="DejaVu Sans Mono" font-size="10" fill="#475569" text-anchor="start">pass_rate : float</text>
+<line x1="928" y1="1172" x2="1222" y2="1172" stroke="#CBD5E1" stroke-width="1"/>
+<text x="932" y="1188.6" font-family="DejaVu Sans Mono" font-size="10" fill="#334155" text-anchor="start">refresh() : void</text>
+<rect x="1370" y="118" width="310" height="266" rx="8" fill="#FFFFFF" stroke="#1F6FEB" stroke-width="2"/>
+<rect x="1370" y="118" width="310" height="46" rx="8" fill="#E8F1FB" stroke="#1F6FEB" stroke-width="2"/>
+<rect x="1370" y="154" width="310" height="10" rx="0" fill="#E8F1FB" stroke="none" stroke-width="0"/>
+<text x="1382" y="133.74" font-family="DejaVu Sans" font-size="9" fill="#1F6FEB" text-anchor="start" font-weight="bold">service · etl</text>
+<text x="1382" y="152.04" font-family="DejaVu Sans" font-size="14" fill="#0F172A" text-anchor="start" font-weight="bold">EtlPipeline</text>
+<text x="1382" y="180.6" font-family="DejaVu Sans Mono" font-size="10" fill="#475569" text-anchor="start">runId : int</text>
+<text x="1382" y="199.6" font-family="DejaVu Sans Mono" font-size="10" fill="#475569" text-anchor="start">batchId : string</text>
+<text x="1382" y="218.6" font-family="DejaVu Sans Mono" font-size="10" fill="#475569" text-anchor="start">status : RunStatus</text>
+<text x="1382" y="237.6" font-family="DejaVu Sans Mono" font-size="10" fill="#475569" text-anchor="start">steps : list</text>
+<line x1="1378" y1="252" x2="1672" y2="252" stroke="#CBD5E1" stroke-width="1"/>
+<text x="1382" y="268.6" font-family="DejaVu Sans Mono" font-size="10" fill="#334155" text-anchor="start">run(trigger) : RunResult</text>
+<text x="1382" y="287.6" font-family="DejaVu Sans Mono" font-size="10" fill="#334155" text-anchor="start">extract() : Batch</text>
+<text x="1382" y="306.6" font-family="DejaVu Sans Mono" font-size="10" fill="#334155" text-anchor="start">transform() : CleanBatch</text>
+<text x="1382" y="325.6" font-family="DejaVu Sans Mono" font-size="10" fill="#334155" text-anchor="start">loadDimensions() : int</text>
+<text x="1382" y="344.6" font-family="DejaVu Sans Mono" font-size="10" fill="#334155" text-anchor="start">loadFacts() : int</text>
+<text x="1382" y="363.6" font-family="DejaVu Sans Mono" font-size="10" fill="#334155" text-anchor="start">refreshAggregates() : int</text>
+<rect x="1370" y="430" width="310" height="171" rx="8" fill="#FFFFFF" stroke="#1F6FEB" stroke-width="2"/>
+<rect x="1370" y="430" width="310" height="46" rx="8" fill="#E8F1FB" stroke="#1F6FEB" stroke-width="2"/>
+<rect x="1370" y="466" width="310" height="10" rx="0" fill="#E8F1FB" stroke="none" stroke-width="0"/>
+<text x="1382" y="445.74" font-family="DejaVu Sans" font-size="9" fill="#1F6FEB" text-anchor="start" font-weight="bold">service · dq_check</text>
+<text x="1382" y="464.04" font-family="DejaVu Sans" font-size="14" fill="#0F172A" text-anchor="start" font-weight="bold">QualityGate</text>
+<text x="1382" y="492.6" font-family="DejaVu Sans Mono" font-size="10" fill="#475569" text-anchor="start">rules : list</text>
+<text x="1382" y="511.6" font-family="DejaVu Sans Mono" font-size="10" fill="#475569" text-anchor="start">score : float</text>
+<text x="1382" y="530.6" font-family="DejaVu Sans Mono" font-size="10" fill="#475569" text-anchor="start">criticalFailures : int</text>
+<line x1="1378" y1="545" x2="1672" y2="545" stroke="#CBD5E1" stroke-width="1"/>
+<text x="1382" y="561.6" font-family="DejaVu Sans Mono" font-size="10" fill="#334155" text-anchor="start">evaluate(runId) : QualityReport</text>
+<text x="1382" y="580.6" font-family="DejaVu Sans Mono" font-size="10" fill="#334155" text-anchor="start">record(check) : void</text>
+<rect x="1370" y="630" width="310" height="209" rx="8" fill="#FFFFFF" stroke="#1F6FEB" stroke-width="2"/>
+<rect x="1370" y="630" width="310" height="46" rx="8" fill="#E8F1FB" stroke="#1F6FEB" stroke-width="2"/>
+<rect x="1370" y="666" width="310" height="10" rx="0" fill="#E8F1FB" stroke="none" stroke-width="0"/>
+<text x="1382" y="645.74" font-family="DejaVu Sans" font-size="9" fill="#1F6FEB" text-anchor="start" font-weight="bold">service · olap</text>
+<text x="1382" y="664.04" font-family="DejaVu Sans" font-size="14" fill="#0F172A" text-anchor="start" font-weight="bold">CubeEngine</text>
+<text x="1382" y="692.6" font-family="DejaVu Sans Mono" font-size="10" fill="#475569" text-anchor="start">cubes : map</text>
+<text x="1382" y="711.6" font-family="DejaVu Sans Mono" font-size="10" fill="#475569" text-anchor="start">measure : Measure</text>
+<text x="1382" y="730.6" font-family="DejaVu Sans Mono" font-size="10" fill="#475569" text-anchor="start">axes : list</text>
+<text x="1382" y="749.6" font-family="DejaVu Sans Mono" font-size="10" fill="#475569" text-anchor="start">slices : list</text>
+<line x1="1378" y1="764" x2="1672" y2="764" stroke="#CBD5E1" stroke-width="1"/>
+<text x="1382" y="780.6" font-family="DejaVu Sans Mono" font-size="10" fill="#334155" text-anchor="start">query(cubeKey, axes, slice) : ResultSet</text>
+<text x="1382" y="799.6" font-family="DejaVu Sans Mono" font-size="10" fill="#334155" text-anchor="start">drill(level) : ResultSet</text>
+<text x="1382" y="818.6" font-family="DejaVu Sans Mono" font-size="10" fill="#334155" text-anchor="start">members(dim) : list</text>
+<rect x="1370" y="880" width="310" height="209" rx="8" fill="#FFFFFF" stroke="#1F6FEB" stroke-width="2"/>
+<rect x="1370" y="880" width="310" height="46" rx="8" fill="#E8F1FB" stroke="#1F6FEB" stroke-width="2"/>
+<rect x="1370" y="916" width="310" height="10" rx="0" fill="#E8F1FB" stroke="none" stroke-width="0"/>
+<text x="1382" y="895.74" font-family="DejaVu Sans" font-size="9" fill="#1F6FEB" text-anchor="start" font-weight="bold">service · analytics</text>
+<text x="1382" y="914.04" font-family="DejaVu Sans" font-size="14" fill="#0F172A" text-anchor="start" font-weight="bold">AnalyticsService</text>
+<text x="1382" y="942.6" font-family="DejaVu Sans Mono" font-size="10" fill="#475569" text-anchor="start">kpis : KpiSet</text>
+<text x="1382" y="961.6" font-family="DejaVu Sans Mono" font-size="10" fill="#475569" text-anchor="start">trend : list</text>
+<text x="1382" y="980.6" font-family="DejaVu Sans Mono" font-size="10" fill="#475569" text-anchor="start">findings : list</text>
+<line x1="1378" y1="995" x2="1672" y2="995" stroke="#CBD5E1" stroke-width="1"/>
+<text x="1382" y="1011.6" font-family="DejaVu Sans Mono" font-size="10" fill="#334155" text-anchor="start">overview() : Payload</text>
+<text x="1382" y="1030.6" font-family="DejaVu Sans Mono" font-size="10" fill="#334155" text-anchor="start">students(filter) : Page</text>
+<text x="1382" y="1049.6" font-family="DejaVu Sans Mono" font-size="10" fill="#334155" text-anchor="start">insights() : Finding[]</text>
+<text x="1382" y="1068.6" font-family="DejaVu Sans Mono" font-size="10" fill="#334155" text-anchor="start">readOnlyQuery(sql) : ResultSet</text>
+<rect x="1370" y="1130" width="310" height="228" rx="8" fill="#FFFFFF" stroke="#1F6FEB" stroke-width="2"/>
+<rect x="1370" y="1130" width="310" height="46" rx="8" fill="#E8F1FB" stroke="#1F6FEB" stroke-width="2"/>
+<rect x="1370" y="1166" width="310" height="10" rx="0" fill="#E8F1FB" stroke="none" stroke-width="0"/>
+<text x="1382" y="1145.74" font-family="DejaVu Sans" font-size="9" fill="#1F6FEB" text-anchor="start" font-weight="bold">entity · etl_run</text>
+<text x="1382" y="1164.04" font-family="DejaVu Sans" font-size="14" fill="#0F172A" text-anchor="start" font-weight="bold">RunAudit</text>
+<text x="1382" y="1192.6" font-family="DejaVu Sans Mono" font-size="10" fill="#475569" text-anchor="start">run_id : int</text>
+<text x="1382" y="1211.6" font-family="DejaVu Sans Mono" font-size="10" fill="#475569" text-anchor="start">started_at : datetime</text>
+<text x="1382" y="1230.6" font-family="DejaVu Sans Mono" font-size="10" fill="#475569" text-anchor="start">duration_ms : int</text>
+<text x="1382" y="1249.6" font-family="DejaVu Sans Mono" font-size="10" fill="#475569" text-anchor="start">rows_in : int</text>
+<text x="1382" y="1268.6" font-family="DejaVu Sans Mono" font-size="10" fill="#475569" text-anchor="start">rows_loaded : int</text>
+<text x="1382" y="1287.6" font-family="DejaVu Sans Mono" font-size="10" fill="#475569" text-anchor="start">rows_rejected : int</text>
+<text x="1382" y="1306.6" font-family="DejaVu Sans Mono" font-size="10" fill="#475569" text-anchor="start">quality_score : float</text>
+<line x1="1378" y1="1321" x2="1672" y2="1321" stroke="#CBD5E1" stroke-width="1"/>
+<text x="1382" y="1337.6" font-family="DejaVu Sans Mono" font-size="10" fill="#334155" text-anchor="start">succeeded() : bool</text>
+<line x1="370" y1="270" x2="920" y2="415" stroke="#A9B8CB" stroke-width="1.2"/>
+<rect x="631" y="333" width="28" height="17" rx="0" fill="#FFFFFF" stroke="none" stroke-width="0"/>
+<text x="645.0" y="345.35" font-family="DejaVu Sans" font-size="10" fill="#475569" text-anchor="middle">1 : *</text>
+<line x1="370" y1="704" x2="920" y2="415" stroke="#A9B8CB" stroke-width="1.2"/>
+<rect x="631" y="551" width="28" height="17" rx="0" fill="#FFFFFF" stroke="none" stroke-width="0"/>
+<text x="645.0" y="562.6" font-family="DejaVu Sans" font-size="10" fill="#475569" text-anchor="middle">1 : *</text>
+<line x1="780" y1="514" x2="920" y2="415" stroke="#A9B8CB" stroke-width="1.2"/>
+<rect x="836" y="455" width="28" height="17" rx="0" fill="#FFFFFF" stroke="none" stroke-width="0"/>
+<text x="850.0" y="467.35" font-family="DejaVu Sans" font-size="10" fill="#475569" text-anchor="middle">1 : *</text>
+<line x1="780" y1="222" x2="920" y2="415" stroke="#A9B8CB" stroke-width="1.2"/>
+<rect x="836" y="310" width="28" height="17" rx="0" fill="#FFFFFF" stroke="none" stroke-width="0"/>
+<text x="850.0" y="321.6" font-family="DejaVu Sans" font-size="10" fill="#475569" text-anchor="middle">1 : *</text>
+<line x1="370" y1="270" x2="920" y2="615" stroke="#A9B8CB" stroke-width="1.2"/>
+<rect x="631" y="433" width="28" height="17" rx="0" fill="#FFFFFF" stroke="none" stroke-width="0"/>
+<text x="645.0" y="445.1" font-family="DejaVu Sans" font-size="10" fill="#475569" text-anchor="middle">1 : *</text>
+<line x1="370" y1="704" x2="920" y2="615" stroke="#A9B8CB" stroke-width="1.2"/>
+<rect x="631" y="650" width="28" height="17" rx="0" fill="#FFFFFF" stroke="none" stroke-width="0"/>
+<text x="645.0" y="662.35" font-family="DejaVu Sans" font-size="10" fill="#475569" text-anchor="middle">1 : *</text>
+<line x1="780" y1="1054" x2="920" y2="615" stroke="#A9B8CB" stroke-width="1.2"/>
+<rect x="836" y="825" width="28" height="17" rx="0" fill="#FFFFFF" stroke="none" stroke-width="0"/>
+<text x="850.0" y="837.35" font-family="DejaVu Sans" font-size="10" fill="#475569" text-anchor="middle">1 : *</text>
+<line x1="370" y1="270" x2="920" y2="766" stroke="#A9B8CB" stroke-width="1.2"/>
+<rect x="631" y="509" width="28" height="17" rx="0" fill="#FFFFFF" stroke="none" stroke-width="0"/>
+<text x="645.0" y="520.85" font-family="DejaVu Sans" font-size="10" fill="#475569" text-anchor="middle">1 : *</text>
+<line x1="370" y1="270" x2="920" y2="926" stroke="#A9B8CB" stroke-width="1.2"/>
+<rect x="631" y="589" width="28" height="17" rx="0" fill="#FFFFFF" stroke="none" stroke-width="0"/>
+<text x="645.0" y="600.6" font-family="DejaVu Sans" font-size="10" fill="#475569" text-anchor="middle">1 : *</text>
+<line x1="370" y1="704" x2="470" y2="222" stroke="#A9B8CB" stroke-width="1.2"/>
+<rect x="391" y="454" width="57" height="17" rx="0" fill="#FFFFFF" stroke="none" stroke-width="0"/>
+<text x="420.0" y="466.1" font-family="DejaVu Sans" font-size="10" fill="#475569" text-anchor="middle">catalogue</text>
+<line x1="215" y1="1061" x2="215" y2="600" stroke="#A9B8CB" stroke-width="1.2"/>
+<rect x="201" y="821" width="28" height="17" rx="0" fill="#FFFFFF" stroke="none" stroke-width="0"/>
+<text x="215.0" y="833.1" font-family="DejaVu Sans" font-size="10" fill="#475569" text-anchor="middle">1 : *</text>
+<line x1="370" y1="975" x2="470" y2="785" stroke="#A9B8CB" stroke-width="1.2"/>
+<rect x="406" y="871" width="28" height="17" rx="0" fill="#FFFFFF" stroke="none" stroke-width="0"/>
+<text x="420.0" y="882.85" font-family="DejaVu Sans" font-size="10" fill="#475569" text-anchor="middle">1 : *</text>
+<line x1="780" y1="785" x2="920" y2="615" stroke="#A9B8CB" stroke-width="1.2"/>
+<rect x="836" y="691" width="28" height="17" rx="0" fill="#FFFFFF" stroke="none" stroke-width="0"/>
+<text x="850.0" y="702.6" font-family="DejaVu Sans" font-size="10" fill="#475569" text-anchor="middle">1 : *</text>
+<line x1="1370" y1="251" x2="1230" y2="415" stroke="#A9B8CB" stroke-width="1.2"/>
+<rect x="1283" y="324" width="34" height="17" rx="0" fill="#FFFFFF" stroke="none" stroke-width="0"/>
+<text x="1300.0" y="335.85" font-family="DejaVu Sans" font-size="10" fill="#475569" text-anchor="middle">loads</text>
+<line x1="1525" y1="384" x2="1525" y2="430" stroke="#A9B8CB" stroke-width="1.2"/>
+<rect x="1502" y="398" width="46" height="17" rx="0" fill="#FFFFFF" stroke="none" stroke-width="0"/>
+<text x="1525.0" y="409.6" font-family="DejaVu Sans" font-size="10" fill="#475569" text-anchor="middle">invokes</text>
+<line x1="1525" y1="601" x2="1525" y2="1130" stroke="#A9B8CB" stroke-width="1.2"/>
+<rect x="1501" y="856" width="47" height="17" rx="0" fill="#FFFFFF" stroke="none" stroke-width="0"/>
+<text x="1525.0" y="868.1" font-family="DejaVu Sans" font-size="10" fill="#475569" text-anchor="middle">updates</text>
+<line x1="1370" y1="734" x2="1230" y2="213" stroke="#A9B8CB" stroke-width="1.2"/>
+<rect x="1278" y="464" width="44" height="17" rx="0" fill="#FFFFFF" stroke="none" stroke-width="0"/>
+<text x="1300.0" y="476.35" font-family="DejaVu Sans" font-size="10" fill="#475569" text-anchor="middle">queries</text>
+<line x1="1525" y1="1089" x2="1525" y2="630" stroke="#A9B8CB" stroke-width="1.2"/>
+<rect x="1497" y="850" width="56" height="17" rx="0" fill="#FFFFFF" stroke="none" stroke-width="0"/>
+<text x="1525.0" y="862.1" font-family="DejaVu Sans" font-size="10" fill="#475569" text-anchor="middle">delegates</text>
+<line x1="1525" y1="1089" x2="1525" y2="1130" stroke="#A9B8CB" stroke-width="1.2"/>
+<rect x="1503" y="1100" width="43" height="17" rx="0" fill="#FFFFFF" stroke="none" stroke-width="0"/>
+<text x="1525.0" y="1112.1" font-family="DejaVu Sans" font-size="10" fill="#475569" text-anchor="middle">reports</text>
+<line x1="1075" y1="1209" x2="1075" y2="118" stroke="#A9B8CB" stroke-width="1.2"/>
+<rect x="1042" y="654" width="66" height="17" rx="0" fill="#FFFFFF" stroke="none" stroke-width="0"/>
+<text x="1075.0" y="666.1" font-family="DejaVu Sans" font-size="10" fill="#475569" text-anchor="middle">accelerates</text>
+<rect x="40" y="1250" width="700" height="54" rx="8" fill="#F1F5F9" stroke="#CBD5E1" stroke-width="1"/>
+<rect x="60" y="1268" width="14" height="14" rx="0" fill="#E8F1FB" stroke="#CBD5E1" stroke-width="1"/>
+<text x="82" y="1278.32" font-family="DejaVu Sans" font-size="12" fill="#475569" text-anchor="start">entity</text>
+<rect x="135" y="1268" width="14" height="14" rx="0" fill="#F1EBFB" stroke="#CBD5E1" stroke-width="1"/>
+<text x="157.0" y="1278.32" font-family="DejaVu Sans" font-size="12" fill="#475569" text-anchor="start">service</text>
+<line x1="217" y1="1275" x2="235" y2="1275" stroke="#A9B8CB" stroke-width="1.8"/>
+<text x="239.0" y="1278.32" font-family="DejaVu Sans" font-size="12" fill="#475569" text-anchor="start">association</text>
+</svg>

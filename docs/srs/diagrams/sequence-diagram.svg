@@ -1,0 +1,139 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1780" height="1560" viewBox="0 0 1780 1560" font-family="DejaVu Sans, Arial, sans-serif">
+<rect width="1780" height="1560" fill="#FFFFFF"/>
+<defs><marker id="arrow" markerWidth="10" markerHeight="8" refX="9" refY="4" orient="auto" markerUnits="strokeWidth"><path d="M0,0 L10,4 L0,8 z" fill="#334155"/></marker><marker id="arrow-blue" markerWidth="10" markerHeight="8" refX="9" refY="4" orient="auto" markerUnits="strokeWidth"><path d="M0,0 L10,4 L0,8 z" fill="#1F6FEB"/></marker><marker id="arrow-gray" markerWidth="10" markerHeight="8" refX="9" refY="4" orient="auto" markerUnits="strokeWidth"><path d="M0,0 L10,4 L0,8 z" fill="#94A3B8"/></marker><marker id="diamond" markerWidth="12" markerHeight="12" refX="11" refY="6" orient="auto" markerUnits="strokeWidth"><path d="M0,6 L6,1 L12,6 L6,11 z" fill="#FFFFFF" stroke="#334155" stroke-width="1.2"/></marker><marker id="diamond-fill" markerWidth="12" markerHeight="12" refX="11" refY="6" orient="auto" markerUnits="strokeWidth"><path d="M0,6 L6,1 L12,6 L6,11 z" fill="#334155"/></marker><marker id="open-arrow" markerWidth="12" markerHeight="12" refX="10" refY="6" orient="auto" markerUnits="strokeWidth"><path d="M1,1 L10,6 L1,11" fill="none" stroke="#334155" stroke-width="1.4"/></marker></defs>
+<rect x="0" y="0" width="1780" height="74" rx="0" fill="#F1F5F9" stroke="none" stroke-width="0"/>
+<rect x="0" y="74" width="1780" height="2" rx="0" fill="#1F6FEB" stroke="none" stroke-width="0"/>
+<text x="40" y="44.92" font-family="DejaVu Sans" font-size="22" fill="#0F172A" text-anchor="start" font-weight="bold">Sequence Diagram</text>
+<text x="40" y="66.32" font-family="DejaVu Sans" font-size="12" fill="#475569" text-anchor="start">Triggering a pipeline run from the interface and reading the fresh analytics payload</text>
+<rect x="40" y="96" width="1700" height="40" rx="8" fill="#F1F5F9" stroke="#CBD5E1" stroke-width="1"/>
+<rect x="40" y="98" width="160" height="40" rx="8" fill="#FFFFFF" stroke="#1F6FEB" stroke-width="1"/>
+<text x="120" y="115.32" font-family="DejaVu Sans" font-size="12" fill="#0F172A" text-anchor="middle" font-weight="bold">Operator</text>
+<text x="120" y="128.74" font-family="DejaVu Sans" font-size="9" fill="#94A3B8" text-anchor="middle">AC-07</text>
+<line x1="120" y1="146" x2="120" y2="1500" stroke="#CBD5E1" stroke-width="1.1" stroke-dasharray="5,5"/>
+<rect x="270" y="98" width="160" height="40" rx="8" fill="#FFFFFF" stroke="#1F6FEB" stroke-width="1"/>
+<text x="350" y="115.32" font-family="DejaVu Sans" font-size="12" fill="#0F172A" text-anchor="middle" font-weight="bold">Dashboard UI</text>
+<text x="350" y="128.74" font-family="DejaVu Sans" font-size="9" fill="#94A3B8" text-anchor="middle">Presentation</text>
+<line x1="350" y1="146" x2="350" y2="1500" stroke="#CBD5E1" stroke-width="1.1" stroke-dasharray="5,5"/>
+<rect x="540" y="98" width="160" height="40" rx="8" fill="#FFFFFF" stroke="#1F6FEB" stroke-width="1"/>
+<text x="620" y="115.32" font-family="DejaVu Sans" font-size="12" fill="#0F172A" text-anchor="middle" font-weight="bold">REST API</text>
+<text x="620" y="128.74" font-family="DejaVu Sans" font-size="9" fill="#94A3B8" text-anchor="middle">Express</text>
+<line x1="620" y1="146" x2="620" y2="1500" stroke="#CBD5E1" stroke-width="1.1" stroke-dasharray="5,5"/>
+<rect x="830" y="98" width="160" height="40" rx="8" fill="#FFFFFF" stroke="#1F6FEB" stroke-width="1"/>
+<text x="910" y="115.32" font-family="DejaVu Sans" font-size="12" fill="#0F172A" text-anchor="middle" font-weight="bold">ETL Pipeline</text>
+<text x="910" y="128.74" font-family="DejaVu Sans" font-size="9" fill="#94A3B8" text-anchor="middle">Domain</text>
+<line x1="910" y1="146" x2="910" y2="1500" stroke="#CBD5E1" stroke-width="1.1" stroke-dasharray="5,5"/>
+<rect x="1110" y="98" width="160" height="40" rx="8" fill="#FFFFFF" stroke="#1F6FEB" stroke-width="1"/>
+<text x="1190" y="115.32" font-family="DejaVu Sans" font-size="12" fill="#0F172A" text-anchor="middle" font-weight="bold">Warehouse</text>
+<text x="1190" y="128.74" font-family="DejaVu Sans" font-size="9" fill="#94A3B8" text-anchor="middle">sql.js</text>
+<line x1="1190" y1="146" x2="1190" y2="1500" stroke="#CBD5E1" stroke-width="1.1" stroke-dasharray="5,5"/>
+<rect x="1370" y="98" width="160" height="40" rx="8" fill="#FFFFFF" stroke="#1F6FEB" stroke-width="1"/>
+<text x="1450" y="115.32" font-family="DejaVu Sans" font-size="12" fill="#0F172A" text-anchor="middle" font-weight="bold">Quality Gate</text>
+<text x="1450" y="128.74" font-family="DejaVu Sans" font-size="9" fill="#94A3B8" text-anchor="middle">Rules</text>
+<line x1="1450" y1="146" x2="1450" y2="1500" stroke="#CBD5E1" stroke-width="1.1" stroke-dasharray="5,5"/>
+<rect x="1590" y="98" width="160" height="40" rx="8" fill="#FFFFFF" stroke="#1F6FEB" stroke-width="1"/>
+<text x="1670" y="115.32" font-family="DejaVu Sans" font-size="12" fill="#0F172A" text-anchor="middle" font-weight="bold">Audit Log</text>
+<text x="1670" y="128.74" font-family="DejaVu Sans" font-size="9" fill="#94A3B8" text-anchor="middle">Control</text>
+<line x1="1670" y1="146" x2="1670" y2="1500" stroke="#CBD5E1" stroke-width="1.1" stroke-dasharray="5,5"/>
+<rect x="111" y="182" width="18" height="1218" rx="3" fill="#E8F1FB" stroke="#93C5FD" stroke-width="1"/>
+<line x1="120" y1="190" x2="350" y2="190" stroke="#334155" stroke-width="1.5"/>
+<polygon points="350,190 341,193 341,186" fill="#334155" stroke="#334155" stroke-width="0.6"/>
+<rect x="179" y="172" width="112" height="16" rx="0" fill="#FFFFFF" stroke="none" stroke-width="0"/>
+<text x="184.0" y="183.6" font-family="DejaVu Sans" font-size="10" fill="#1E293B" text-anchor="start">click Run ETL Now</text>
+<rect x="341" y="240" width="18" height="38" rx="3" fill="#E8F1FB" stroke="#93C5FD" stroke-width="1"/>
+<line x1="350" y1="248" x2="620" y2="248" stroke="#334155" stroke-width="1.5"/>
+<polygon points="620,248 611,251 611,244" fill="#334155" stroke="#334155" stroke-width="0.6"/>
+<rect x="432" y="230" width="106" height="16" rx="0" fill="#FFFFFF" stroke="none" stroke-width="0"/>
+<text x="437.0" y="241.6" font-family="DejaVu Sans" font-size="10" fill="#1E293B" text-anchor="start">POST /api/etl/run</text>
+<rect x="611" y="298" width="18" height="402" rx="3" fill="#E8F1FB" stroke="#93C5FD" stroke-width="1"/>
+<line x1="620" y1="306" x2="910" y2="306" stroke="#334155" stroke-width="1.5"/>
+<polygon points="910,306 901,309 901,302" fill="#334155" stroke="#334155" stroke-width="0.6"/>
+<rect x="727" y="288" width="75" height="16" rx="0" fill="#FFFFFF" stroke="none" stroke-width="0"/>
+<text x="732.5" y="299.6" font-family="DejaVu Sans" font-size="10" fill="#1E293B" text-anchor="start">run(trigger)</text>
+<line x1="910" y1="364" x2="1670" y2="364" stroke="#334155" stroke-width="1.5" stroke-dasharray="6,4"/>
+<polygon points="1670,364 1661,367 1661,360" fill="#334155" stroke="#334155" stroke-width="0.6"/>
+<rect x="1189" y="346" width="202" height="16" rx="0" fill="#FFFFFF" stroke="none" stroke-width="0"/>
+<text x="1194.0" y="357.6" font-family="DejaVu Sans" font-size="10" fill="#1E293B" text-anchor="start">insert run record · status Running</text>
+<rect x="901" y="406" width="18" height="604" rx="3" fill="#E8F1FB" stroke="#93C5FD" stroke-width="1"/>
+<line x1="910" y1="414" x2="1190" y2="414" stroke="#334155" stroke-width="1.5"/>
+<polygon points="1190,414 1181,417 1181,410" fill="#334155" stroke="#334155" stroke-width="0.6"/>
+<rect x="980" y="396" width="140" height="16" rx="0" fill="#FFFFFF" stroke="none" stroke-width="0"/>
+<text x="985.0" y="407.6" font-family="DejaVu Sans" font-size="10" fill="#1E293B" text-anchor="start">truncate staging tables</text>
+<line x1="910" y1="462" x2="1190" y2="462" stroke="#334155" stroke-width="1.5"/>
+<polygon points="1190,462 1181,465 1181,458" fill="#334155" stroke="#334155" stroke-width="0.6"/>
+<rect x="911" y="444" width="278" height="16" rx="0" fill="#FFFFFF" stroke="none" stroke-width="0"/>
+<text x="916.0" y="455.6" font-family="DejaVu Sans" font-size="10" fill="#1E293B" text-anchor="start">extract sources into raw staging · 115113 rows</text>
+<line x1="910" y1="510" x2="1190" y2="510" stroke="#334155" stroke-width="1.5"/>
+<polygon points="1190,510 1181,513 1181,506" fill="#334155" stroke="#334155" stroke-width="0.6"/>
+<rect x="943" y="492" width="213" height="16" rx="0" fill="#FFFFFF" stroke="none" stroke-width="0"/>
+<text x="948.5" y="503.6" font-family="DejaVu Sans" font-size="10" fill="#1E293B" text-anchor="start">transform and validate staged rows</text>
+<rect x="1000" y="550" width="320" height="32" rx="8" fill="#FCE8ED" stroke="#BE123C" stroke-width="1"/>
+<text x="1160" y="564.6" font-family="DejaVu Sans" font-size="10" fill="#BE123C" text-anchor="middle" font-weight="bold">645 rows quarantined with reason</text>
+<line x1="910" y1="614" x2="1190" y2="614" stroke="#334155" stroke-width="1.5"/>
+<polygon points="1190,614 1181,617 1181,610" fill="#334155" stroke="#334155" stroke-width="0.6"/>
+<rect x="911" y="596" width="278" height="16" rx="0" fill="#FFFFFF" stroke="none" stroke-width="0"/>
+<text x="916.0" y="607.6" font-family="DejaVu Sans" font-size="10" fill="#1E293B" text-anchor="start">load conformed dimensions and SCD2 versions</text>
+<line x1="910" y1="662" x2="1190" y2="662" stroke="#334155" stroke-width="1.5"/>
+<polygon points="1190,662 1181,665 1181,658" fill="#334155" stroke="#334155" stroke-width="0.6"/>
+<rect x="924" y="644" width="251" height="16" rx="0" fill="#FFFFFF" stroke="none" stroke-width="0"/>
+<text x="929.5" y="655.6" font-family="DejaVu Sans" font-size="10" fill="#1E293B" text-anchor="start">load facts with point in time key resolution</text>
+<line x1="910" y1="710" x2="1190" y2="710" stroke="#334155" stroke-width="1.5"/>
+<polygon points="1190,710 1181,713 1181,706" fill="#334155" stroke="#334155" stroke-width="0.6"/>
+<rect x="975" y="692" width="149" height="16" rx="0" fill="#FFFFFF" stroke="none" stroke-width="0"/>
+<text x="980.5" y="703.6" font-family="DejaVu Sans" font-size="10" fill="#1E293B" text-anchor="start">rebuild aggregate tables</text>
+<line x1="910" y1="764" x2="1450" y2="764" stroke="#334155" stroke-width="1.5"/>
+<polygon points="1450,764 1441,767 1441,760" fill="#334155" stroke="#334155" stroke-width="0.6"/>
+<rect x="1132" y="746" width="96" height="16" rx="0" fill="#FFFFFF" stroke="none" stroke-width="0"/>
+<text x="1137.0" y="757.6" font-family="DejaVu Sans" font-size="10" fill="#1E293B" text-anchor="start">evaluate(runId)</text>
+<rect x="1441" y="808" width="18" height="208" rx="3" fill="#E8F1FB" stroke="#93C5FD" stroke-width="1"/>
+<line x1="1450" y1="816" x2="1190" y2="816" stroke="#334155" stroke-width="1.5"/>
+<polygon points="1190,816 1198,812 1198,819" fill="#334155" stroke="#334155" stroke-width="0.6"/>
+<rect x="1251" y="798" width="138" height="16" rx="0" fill="#FFFFFF" stroke="none" stroke-width="0"/>
+<text x="1256.0" y="809.6" font-family="DejaVu Sans" font-size="10" fill="#1E293B" text-anchor="start">run 11 validation rules</text>
+<line x1="1450" y1="864" x2="1190" y2="864" stroke="#334155" stroke-width="1.5"/>
+<polygon points="1190,864 1198,860 1198,867" fill="#334155" stroke="#334155" stroke-width="0.6"/>
+<rect x="1207" y="846" width="225" height="16" rx="0" fill="#FFFFFF" stroke="none" stroke-width="0"/>
+<text x="1212.5" y="857.6" font-family="DejaVu Sans" font-size="10" fill="#1E293B" text-anchor="start">count passed and failed rows per rule</text>
+<rect x="1250" y="902" width="340" height="34" rx="8" fill="#E8F5EC" stroke="#15803D" stroke-width="1"/>
+<text x="1420" y="917.6" font-family="DejaVu Sans" font-size="10" fill="#15803D" text-anchor="middle" font-weight="bold">all rules passed · score 100%</text>
+<line x1="1450" y1="972" x2="1670" y2="972" stroke="#334155" stroke-width="1.5" stroke-dasharray="6,4"/>
+<polygon points="1670,972 1661,975 1661,968" fill="#334155" stroke="#334155" stroke-width="0.6"/>
+<rect x="1495" y="954" width="129" height="16" rx="0" fill="#FFFFFF" stroke="none" stroke-width="0"/>
+<text x="1500.5" y="965.6" font-family="DejaVu Sans" font-size="10" fill="#1E293B" text-anchor="start">insert dq_check rows</text>
+<line x1="1450" y1="1020" x2="910" y2="1020" stroke="#1F6FEB" stroke-width="1.5" stroke-dasharray="6,4"/>
+<polygon points="910,1020 918,1016 918,1023" fill="#1F6FEB" stroke="#1F6FEB" stroke-width="0.6"/>
+<rect x="1136" y="1002" width="88" height="16" rx="0" fill="#FFFFFF" stroke="none" stroke-width="0"/>
+<text x="1141.0" y="1013.6" font-family="DejaVu Sans" font-size="10" fill="#1E293B" text-anchor="start">QualityReport</text>
+<line x1="910" y1="1078" x2="1190" y2="1078" stroke="#334155" stroke-width="1.5"/>
+<polygon points="1190,1078 1181,1081 1181,1074" fill="#334155" stroke="#334155" stroke-width="0.6"/>
+<rect x="947" y="1060" width="205" height="16" rx="0" fill="#FFFFFF" stroke="none" stroke-width="0"/>
+<text x="952.5" y="1071.6" font-family="DejaVu Sans" font-size="10" fill="#1E293B" text-anchor="start">COMMIT · persist warehouse.sqlite</text>
+<line x1="910" y1="1128" x2="1670" y2="1128" stroke="#334155" stroke-width="1.5"/>
+<polygon points="1670,1128 1661,1131 1661,1124" fill="#334155" stroke="#334155" stroke-width="0.6"/>
+<rect x="1186" y="1110" width="207" height="16" rx="0" fill="#FFFFFF" stroke="none" stroke-width="0"/>
+<text x="1191.5" y="1121.6" font-family="DejaVu Sans" font-size="10" fill="#1E293B" text-anchor="start">log steps, row counts and duration</text>
+<line x1="910" y1="1184" x2="620" y2="1184" stroke="#1F6FEB" stroke-width="1.5" stroke-dasharray="6,4"/>
+<polygon points="620,1184 628,1180 628,1187" fill="#1F6FEB" stroke="#1F6FEB" stroke-width="0.6"/>
+<rect x="731" y="1166" width="67" height="16" rx="0" fill="#FFFFFF" stroke="none" stroke-width="0"/>
+<text x="736.5" y="1177.6" font-family="DejaVu Sans" font-size="10" fill="#1E293B" text-anchor="start">RunResult</text>
+<line x1="620" y1="1242" x2="350" y2="1242" stroke="#1F6FEB" stroke-width="1.5" stroke-dasharray="6,4"/>
+<polygon points="350,1242 358,1238 358,1245" fill="#1F6FEB" stroke="#1F6FEB" stroke-width="0.6"/>
+<rect x="381" y="1224" width="207" height="16" rx="0" fill="#FFFFFF" stroke="none" stroke-width="0"/>
+<text x="386.5" y="1235.6" font-family="DejaVu Sans" font-size="10" fill="#1E293B" text-anchor="start">200 OK · runId, rowsLoaded, score</text>
+<rect x="341" y="1292" width="18" height="128" rx="3" fill="#E8F1FB" stroke="#93C5FD" stroke-width="1"/>
+<line x1="350" y1="1300" x2="620" y2="1300" stroke="#334155" stroke-width="1.5"/>
+<polygon points="620,1300 611,1303 611,1296" fill="#334155" stroke="#334155" stroke-width="0.6"/>
+<rect x="428" y="1282" width="114" height="16" rx="0" fill="#FFFFFF" stroke="none" stroke-width="0"/>
+<text x="433.0" y="1293.6" font-family="DejaVu Sans" font-size="10" fill="#1E293B" text-anchor="start">GET /api/overview</text>
+<line x1="620" y1="1352" x2="1190" y2="1352" stroke="#334155" stroke-width="1.5"/>
+<polygon points="1190,1352 1181,1355 1181,1348" fill="#334155" stroke="#334155" stroke-width="0.6"/>
+<rect x="812" y="1334" width="185" height="16" rx="0" fill="#FFFFFF" stroke="none" stroke-width="0"/>
+<text x="817.5" y="1345.6" font-family="DejaVu Sans" font-size="10" fill="#1E293B" text-anchor="start">aggregate KPIs, trend, findings</text>
+<line x1="620" y1="1400" x2="350" y2="1400" stroke="#1F6FEB" stroke-width="1.5" stroke-dasharray="6,4"/>
+<polygon points="350,1400 358,1396 358,1403" fill="#1F6FEB" stroke="#1F6FEB" stroke-width="0.6"/>
+<rect x="457" y="1382" width="55" height="16" rx="0" fill="#FFFFFF" stroke="none" stroke-width="0"/>
+<text x="462.5" y="1393.6" font-family="DejaVu Sans" font-size="10" fill="#1E293B" text-anchor="start">payload</text>
+<line x1="350" y1="1452" x2="120" y2="1452" stroke="#1F6FEB" stroke-width="1.5" stroke-dasharray="6,4"/>
+<polygon points="120,1452 128,1448 128,1455" fill="#1F6FEB" stroke="#1F6FEB" stroke-width="0.6"/>
+<rect x="149" y="1434" width="171" height="16" rx="0" fill="#FFFFFF" stroke="none" stroke-width="0"/>
+<text x="154.5" y="1445.6" font-family="DejaVu Sans" font-size="10" fill="#1E293B" text-anchor="start">render refreshed dashboard</text>
+</svg>

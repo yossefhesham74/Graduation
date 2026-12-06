@@ -1,0 +1,91 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1500" height="1560" viewBox="0 0 1500 1560" font-family="DejaVu Sans, Arial, sans-serif">
+<rect width="1500" height="1560" fill="#FFFFFF"/>
+<defs><marker id="arrow" markerWidth="10" markerHeight="8" refX="9" refY="4" orient="auto" markerUnits="strokeWidth"><path d="M0,0 L10,4 L0,8 z" fill="#334155"/></marker><marker id="arrow-blue" markerWidth="10" markerHeight="8" refX="9" refY="4" orient="auto" markerUnits="strokeWidth"><path d="M0,0 L10,4 L0,8 z" fill="#1F6FEB"/></marker><marker id="arrow-gray" markerWidth="10" markerHeight="8" refX="9" refY="4" orient="auto" markerUnits="strokeWidth"><path d="M0,0 L10,4 L0,8 z" fill="#94A3B8"/></marker><marker id="diamond" markerWidth="12" markerHeight="12" refX="11" refY="6" orient="auto" markerUnits="strokeWidth"><path d="M0,6 L6,1 L12,6 L6,11 z" fill="#FFFFFF" stroke="#334155" stroke-width="1.2"/></marker><marker id="diamond-fill" markerWidth="12" markerHeight="12" refX="11" refY="6" orient="auto" markerUnits="strokeWidth"><path d="M0,6 L6,1 L12,6 L6,11 z" fill="#334155"/></marker><marker id="open-arrow" markerWidth="12" markerHeight="12" refX="10" refY="6" orient="auto" markerUnits="strokeWidth"><path d="M1,1 L10,6 L1,11" fill="none" stroke="#334155" stroke-width="1.4"/></marker></defs>
+<rect x="0" y="0" width="1500" height="74" rx="0" fill="#F1F5F9" stroke="none" stroke-width="0"/>
+<rect x="0" y="74" width="1500" height="2" rx="0" fill="#1F6FEB" stroke="none" stroke-width="0"/>
+<text x="40" y="44.92" font-family="DejaVu Sans" font-size="22" fill="#0F172A" text-anchor="start" font-weight="bold">Activity Diagram</text>
+<text x="40" y="66.32" font-family="DejaVu Sans" font-size="12" fill="#475569" text-anchor="start">Pipeline execution: from operator trigger to a signed off warehouse</text>
+<circle cx="750" cy="98" r="14" fill="#0F172A" stroke="#0F172A" stroke-width="1.5"/>
+<line x1="750" y1="112" x2="750" y2="120" stroke="#0F172A" stroke-width="1.6"/>
+<rect x="560" y="120" width="380" height="62" rx="12" fill="#E8F1FB" stroke="#1F6FEB" stroke-width="2"/>
+<text x="750" y="143.18" font-family="DejaVu Sans" font-size="13" fill="#0F172A" text-anchor="middle" font-weight="bold">Trigger execution</text>
+<text x="750" y="163.46" font-family="DejaVu Sans" font-size="11" fill="#475569" text-anchor="middle">operator action or scheduled command</text>
+<line x1="750" y1="182" x2="750" y2="208" stroke="#475569" stroke-width="1.6"/>
+<rect x="560" y="208" width="380" height="62" rx="12" fill="#F1EBFB" stroke="#6D28D9" stroke-width="2"/>
+<text x="750" y="231.18" font-family="DejaVu Sans" font-size="13" fill="#0F172A" text-anchor="middle" font-weight="bold">Create run record</text>
+<text x="750" y="251.46" font-family="DejaVu Sans" font-size="11" fill="#475569" text-anchor="middle">status Running, trigger source captured</text>
+<line x1="750" y1="270" x2="750" y2="296" stroke="#475569" stroke-width="1.6"/>
+<rect x="560" y="296" width="380" height="62" rx="12" fill="#FEF3E2" stroke="#B45309" stroke-width="2"/>
+<text x="750" y="319.18" font-family="DejaVu Sans" font-size="13" fill="#0F172A" text-anchor="middle" font-weight="bold">Truncate staging tables</text>
+<text x="750" y="339.46" font-family="DejaVu Sans" font-size="11" fill="#475569" text-anchor="middle">isolate the new batch</text>
+<line x1="750" y1="358" x2="750" y2="384" stroke="#475569" stroke-width="1.6"/>
+<rect x="550" y="384" width="400" height="62" rx="12" fill="#E6F4F1" stroke="#0F766E" stroke-width="2"/>
+<text x="750" y="407.18" font-family="DejaVu Sans" font-size="13" fill="#0F172A" text-anchor="middle" font-weight="bold">Extract every source feed</text>
+<text x="750" y="427.46" font-family="DejaVu Sans" font-size="11" fill="#475569" text-anchor="middle">raw staging stamped with batch id</text>
+<line x1="750" y1="446" x2="750" y2="472" stroke="#475569" stroke-width="1.6"/>
+<rect x="545" y="472" width="410" height="62" rx="12" fill="#E6F4F1" stroke="#0F766E" stroke-width="2"/>
+<text x="750" y="495.18" font-family="DejaVu Sans" font-size="13" fill="#0F172A" text-anchor="middle" font-weight="bold">Transform and validate</text>
+<text x="750" y="515.46" font-family="DejaVu Sans" font-size="11" fill="#475569" text-anchor="middle">cast, check references, check ranges</text>
+<line x1="750" y1="534" x2="750" y2="558" stroke="#475569" stroke-width="1.6"/>
+<polygon points="750,558 870,600 750,642 630,600" fill="#FEF3E2" stroke="#B45309" stroke-width="1.5"/>
+<text x="750" y="594.32" font-family="DejaVu Sans" font-size="12" fill="#0F172A" text-anchor="middle" font-weight="bold">Row valid?</text>
+<text x="750" y="612.32" font-family="DejaVu Sans" font-size="12" fill="#0F172A" text-anchor="middle" font-weight="bold">per staged row</text>
+<line x1="870" y1="600" x2="1050" y2="600" stroke="#BE123C" stroke-width="1.6"/>
+<text x="900" y="593.46" font-family="DejaVu Sans" font-size="11" fill="#BE123C" text-anchor="start" font-weight="bold">reject</text>
+<rect x="1050" y="570" width="340" height="62" rx="12" fill="#FCE8ED" stroke="#BE123C" stroke-width="2"/>
+<text x="1220" y="596.32" font-family="DejaVu Sans" font-size="12" fill="#0F172A" text-anchor="middle" font-weight="bold">Store row with reason</text>
+<text x="1220" y="614.6" font-family="DejaVu Sans" font-size="10" fill="#475569" text-anchor="middle">quarantine, never drop</text>
+<line x1="750" y1="642" x2="750" y2="668" stroke="#475569" stroke-width="1.6"/>
+<text x="762" y="655.46" font-family="DejaVu Sans" font-size="11" fill="#15803D" text-anchor="start" font-weight="bold">valid</text>
+<rect x="530" y="668" width="440" height="62" rx="12" fill="#E8F1FB" stroke="#1F6FEB" stroke-width="2"/>
+<text x="750" y="691.18" font-family="DejaVu Sans" font-size="13" fill="#0F172A" text-anchor="middle" font-weight="bold">Load conformed dimensions</text>
+<text x="750" y="711.46" font-family="DejaVu Sans" font-size="11" fill="#475569" text-anchor="middle">idempotent inserts, department, term, course, faculty</text>
+<line x1="750" y1="730" x2="750" y2="754" stroke="#475569" stroke-width="1.6"/>
+<polygon points="750,754 870,802 750,850 630,802" fill="#FEF3E2" stroke="#B45309" stroke-width="1.5"/>
+<text x="750" y="796.32" font-family="DejaVu Sans" font-size="12" fill="#0F172A" text-anchor="middle" font-weight="bold">Attributes</text>
+<text x="750" y="814.32" font-family="DejaVu Sans" font-size="12" fill="#0F172A" text-anchor="middle" font-weight="bold">changed?</text>
+<line x1="870" y1="808" x2="1050" y2="808" stroke="#6D28D9" stroke-width="1.6"/>
+<text x="900" y="801.46" font-family="DejaVu Sans" font-size="11" fill="#6D28D9" text-anchor="start" font-weight="bold">yes</text>
+<rect x="1050" y="778" width="340" height="62" rx="12" fill="#F1EBFB" stroke="#6D28D9" stroke-width="2"/>
+<text x="1220" y="804.32" font-family="DejaVu Sans" font-size="12" fill="#0F172A" text-anchor="middle" font-weight="bold">Close version, open new one</text>
+<text x="1220" y="822.6" font-family="DejaVu Sans" font-size="10" fill="#475569" text-anchor="middle">valid_to, is_current, version_no</text>
+<polyline points="1050,809 812,809 812,850" fill="none" stroke="#6D28D9" stroke-width="1.5" stroke-dasharray="5,4"/>
+<polygon points="812,850 808,841 815,841" fill="#6D28D9" stroke="#6D28D9" stroke-width="0.6"/>
+<line x1="750" y1="850" x2="750" y2="876" stroke="#475569" stroke-width="1.6"/>
+<text x="762" y="863.46" font-family="DejaVu Sans" font-size="11" fill="#15803D" text-anchor="start" font-weight="bold">no change</text>
+<rect x="530" y="876" width="440" height="62" rx="12" fill="#E8F5EC" stroke="#15803D" stroke-width="2"/>
+<text x="750" y="899.18" font-family="DejaVu Sans" font-size="13" fill="#0F172A" text-anchor="middle" font-weight="bold">Load fact tables</text>
+<text x="750" y="919.46" font-family="DejaVu Sans" font-size="11" fill="#475569" text-anchor="middle">resolve key valid on event date, skip duplicates</text>
+<line x1="750" y1="938" x2="750" y2="964" stroke="#475569" stroke-width="1.6"/>
+<rect x="520" y="964" width="460" height="62" rx="12" fill="#E8F5EC" stroke="#15803D" stroke-width="2"/>
+<text x="750" y="987.18" font-family="DejaVu Sans" font-size="13" fill="#0F172A" text-anchor="middle" font-weight="bold">Rebuild aggregate tables</text>
+<text x="750" y="1007.46" font-family="DejaVu Sans" font-size="11" fill="#475569" text-anchor="middle">term by department, course by level, graduation by year</text>
+<line x1="750" y1="1026" x2="750" y2="1052" stroke="#475569" stroke-width="1.6"/>
+<rect x="550" y="1052" width="400" height="62" rx="12" fill="#FEF3E2" stroke="#B45309" stroke-width="2"/>
+<text x="750" y="1075.18" font-family="DejaVu Sans" font-size="13" fill="#0F172A" text-anchor="middle" font-weight="bold">Execute quality suite</text>
+<text x="750" y="1095.46" font-family="DejaVu Sans" font-size="11" fill="#475569" text-anchor="middle">eleven rules, compute quality score</text>
+<line x1="750" y1="1114" x2="750" y2="1138" stroke="#475569" stroke-width="1.6"/>
+<polygon points="750,1138 870,1180 750,1222 630,1180" fill="#FEF3E2" stroke="#B45309" stroke-width="1.5"/>
+<text x="750" y="1174.32" font-family="DejaVu Sans" font-size="12" fill="#0F172A" text-anchor="middle" font-weight="bold">Blocking</text>
+<text x="750" y="1192.32" font-family="DejaVu Sans" font-size="12" fill="#0F172A" text-anchor="middle" font-weight="bold">failure?</text>
+<line x1="870" y1="1180" x2="1050" y2="1180" stroke="#BE123C" stroke-width="1.6"/>
+<text x="900" y="1173.46" font-family="DejaVu Sans" font-size="11" fill="#BE123C" text-anchor="start" font-weight="bold">yes</text>
+<rect x="1050" y="1150" width="340" height="62" rx="12" fill="#FCE8ED" stroke="#BE123C" stroke-width="2"/>
+<text x="1220" y="1176.32" font-family="DejaVu Sans" font-size="12" fill="#0F172A" text-anchor="middle" font-weight="bold">Mark run failed</text>
+<text x="1220" y="1194.6" font-family="DejaVu Sans" font-size="10" fill="#475569" text-anchor="middle">keep audit trail, alert operator</text>
+<line x1="750" y1="1222" x2="750" y2="1248" stroke="#475569" stroke-width="1.6"/>
+<text x="762" y="1235.46" font-family="DejaVu Sans" font-size="11" fill="#15803D" text-anchor="start" font-weight="bold">no</text>
+<rect x="540" y="1248" width="420" height="62" rx="12" fill="#E8F1FB" stroke="#1F6FEB" stroke-width="2"/>
+<text x="750" y="1271.18" font-family="DejaVu Sans" font-size="13" fill="#0F172A" text-anchor="middle" font-weight="bold">Persist warehouse and log</text>
+<text x="750" y="1291.46" font-family="DejaVu Sans" font-size="11" fill="#475569" text-anchor="middle">run succeeded, steps, checks, score</text>
+<line x1="750" y1="1310" x2="750" y2="1340" stroke="#0F172A" stroke-width="1.8"/>
+<circle cx="750" cy="1354" r="15" fill="#FFFFFF" stroke="#0F172A" stroke-width="1.8"/>
+<circle cx="750" cy="1354" r="9" fill="#0F172A" stroke="#0F172A" stroke-width="1.5"/>
+<rect x="40" y="1646" width="620" height="52" rx="8" fill="#F1F5F9" stroke="#CBD5E1" stroke-width="1"/>
+<rect x="60" y="1656" width="14" height="14" rx="0" fill="#E8F1FB" stroke="#CBD5E1" stroke-width="1"/>
+<text x="82" y="1666.32" font-family="DejaVu Sans" font-size="12" fill="#475569" text-anchor="start">process</text>
+<rect x="146" y="1656" width="14" height="14" rx="0" fill="#FEF3E2" stroke="#CBD5E1" stroke-width="1"/>
+<text x="168.0" y="1666.32" font-family="DejaVu Sans" font-size="12" fill="#475569" text-anchor="start">decision</text>
+<rect x="235" y="1656" width="14" height="14" rx="0" fill="#FCE8ED" stroke="#CBD5E1" stroke-width="1"/>
+<text x="257.0" y="1666.32" font-family="DejaVu Sans" font-size="12" fill="#475569" text-anchor="start">exception path</text>
+</svg>
