@@ -662,7 +662,7 @@ for name, body, color in ops:
     x += Inches(2.38)
 
 text(s, Inches(0.8), Inches(3.15), Inches(6), Inches(0.3), 'TREND · AVERAGE SCORE AND PASS RATE BY SEMESTER', 10, CYAN, True)
-cats = [t['term'].replace(' 20', "\n'2") for t in data['trend']]
+cats = [t['term'].replace('Fall ', 'Fall\n').replace('Spring ', 'Spring\n') for t in data['trend']]
 line_chart(s, Inches(0.75), Inches(3.45), Inches(6.3), Inches(3.1), cats,
            [('Average score', [t['avg_score'] for t in data['trend']]),
             ('Pass rate', [t['pass_rate'] for t in data['trend']])],
