@@ -45,6 +45,7 @@ python3 scripts/build_deck.py
 Regenerate the diagrams and the document:
 
 ```bash
+pip install python-docx
 python3 docs/srs/make_diagrams.py
 python3 docs/srs/build_srs.py
 ```
