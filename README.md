@@ -26,6 +26,29 @@ npm run rebuild   # regenerate the source layer and reload the warehouse
 python3 scripts/build_deck.py
 ```
 
+## Advanced Software Engineering deliverables
+
+`docs/University-Analytics-SRS.docx` is a complete Software Requirements Specification: purpose and scope, stakeholders and actors, 18 functional requirements, 13 use cases with three fully specified, 12 quality requirements, the seven system models, data requirements, external interfaces, a traceability matrix, acceptance tests and a risk register.
+
+`docs/srs/diagrams/` holds the seven models as both PNG and SVG:
+
+| Model | File |
+| --- | --- |
+| Context diagram | `context-diagram.png` / `.svg` |
+| Use case diagram | `usecase-diagram.png` / `.svg` |
+| Activity diagram | `activity-diagram.png` / `.svg` |
+| Class diagram | `class-diagram.png` / `.svg` |
+| Sequence diagram | `sequence-diagram.png` / `.svg` |
+| State machine diagram | `state-diagram.png` / `.svg` |
+| Deployment diagram | `deployment-diagram.png` / `.svg` |
+
+Regenerate the diagrams and the document:
+
+```bash
+python3 docs/srs/make_diagrams.py
+python3 docs/srs/build_srs.py
+```
+
 ## Architecture
 
 | Layer | Tables | Purpose |

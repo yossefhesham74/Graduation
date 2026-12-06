@@ -1,0 +1,118 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1700" height="1000" viewBox="0 0 1700 1000" font-family="DejaVu Sans, Arial, sans-serif">
+<rect width="1700" height="1000" fill="#FFFFFF"/>
+<defs><marker id="arrow" markerWidth="10" markerHeight="8" refX="9" refY="4" orient="auto" markerUnits="strokeWidth"><path d="M0,0 L10,4 L0,8 z" fill="#334155"/></marker><marker id="arrow-blue" markerWidth="10" markerHeight="8" refX="9" refY="4" orient="auto" markerUnits="strokeWidth"><path d="M0,0 L10,4 L0,8 z" fill="#1F6FEB"/></marker><marker id="arrow-gray" markerWidth="10" markerHeight="8" refX="9" refY="4" orient="auto" markerUnits="strokeWidth"><path d="M0,0 L10,4 L0,8 z" fill="#94A3B8"/></marker><marker id="diamond" markerWidth="12" markerHeight="12" refX="11" refY="6" orient="auto" markerUnits="strokeWidth"><path d="M0,6 L6,1 L12,6 L6,11 z" fill="#FFFFFF" stroke="#334155" stroke-width="1.2"/></marker><marker id="diamond-fill" markerWidth="12" markerHeight="12" refX="11" refY="6" orient="auto" markerUnits="strokeWidth"><path d="M0,6 L6,1 L12,6 L6,11 z" fill="#334155"/></marker><marker id="open-arrow" markerWidth="12" markerHeight="12" refX="10" refY="6" orient="auto" markerUnits="strokeWidth"><path d="M1,1 L10,6 L1,11" fill="none" stroke="#334155" stroke-width="1.4"/></marker></defs>
+<rect x="0" y="0" width="1700" height="74" rx="0" fill="#F1F5F9" stroke="none" stroke-width="0"/>
+<rect x="0" y="74" width="1700" height="2" rx="0" fill="#1F6FEB" stroke="none" stroke-width="0"/>
+<text x="40" y="44.92" font-family="DejaVu Sans" font-size="22" fill="#0F172A" text-anchor="start" font-weight="bold">Context Diagram</text>
+<text x="40" y="66.32" font-family="DejaVu Sans" font-size="12" fill="#475569" text-anchor="start">System boundary, external entities and information flows</text>
+<rect x="520" y="250" width="660" height="470" rx="16" fill="#FFFFFF" stroke="#1F6FEB" stroke-width="2" stroke-dasharray="8,5"/>
+<rect x="520" y="250" width="660" height="52" rx="16" fill="#E8F1FB" stroke="none" stroke-width="0"/>
+<text x="850.0" y="281.34" font-family="DejaVu Sans" font-size="19" fill="#0F172A" text-anchor="middle" font-weight="bold">University Analytics Data Warehouse</text>
+<text x="850.0" y="338.32" font-family="DejaVu Sans" font-size="12" fill="#475569" text-anchor="middle">A0 · Software System</text>
+<rect x="546" y="355" width="292" height="84" rx="10" fill="#E8F1FB" stroke="#1F6FEB" stroke-width="1"/>
+<text x="562" y="383.04" font-family="DejaVu Sans" font-size="14" fill="#0F172A" text-anchor="start" font-weight="bold">P1  Source ingestion</text>
+<text x="562" y="407.32" font-family="DejaVu Sans" font-size="12" fill="#475569" text-anchor="start">10 operational tables</text>
+<rect x="862" y="355" width="292" height="84" rx="10" fill="#E8F1FB" stroke="#1F6FEB" stroke-width="1"/>
+<text x="878" y="383.04" font-family="DejaVu Sans" font-size="14" fill="#0F172A" text-anchor="start" font-weight="bold">P2  Staging and validation</text>
+<text x="878" y="407.32" font-family="DejaVu Sans" font-size="12" fill="#475569" text-anchor="start">raw and clean layers</text>
+<rect x="546" y="455" width="292" height="84" rx="10" fill="#E8F1FB" stroke="#1F6FEB" stroke-width="1"/>
+<text x="562" y="483.04" font-family="DejaVu Sans" font-size="14" fill="#0F172A" text-anchor="start" font-weight="bold">P3  Dimensional load</text>
+<text x="562" y="507.32" font-family="DejaVu Sans" font-size="12" fill="#475569" text-anchor="start">SCD2 · surrogate keys</text>
+<rect x="862" y="455" width="292" height="84" rx="10" fill="#E8F1FB" stroke="#1F6FEB" stroke-width="1"/>
+<text x="878" y="483.04" font-family="DejaVu Sans" font-size="14" fill="#0F172A" text-anchor="start" font-weight="bold">P4  Analytical services</text>
+<text x="878" y="507.32" font-family="DejaVu Sans" font-size="12" fill="#475569" text-anchor="start">4 cubes · 21 measures</text>
+<rect x="546" y="555" width="608" height="84" rx="10" fill="#E8F1FB" stroke="#1F6FEB" stroke-width="1"/>
+<text x="562" y="583.04" font-family="DejaVu Sans" font-size="14" fill="#0F172A" text-anchor="start" font-weight="bold">P5  Presentation layer</text>
+<text x="562" y="607.32" font-family="DejaVu Sans" font-size="12" fill="#475569" text-anchor="start">8 screens · 23 endpoints</text>
+<rect x="150" y="190" width="300" height="88" rx="10" fill="#F1F5F9" stroke="#475569" stroke-width="1"/>
+<text x="166" y="221.18" font-family="DejaVu Sans" font-size="13" fill="#0F172A" text-anchor="start" font-weight="bold">AC-09 Registration System</text>
+<text x="166" y="245.46" font-family="DejaVu Sans" font-size="11" fill="#475569" text-anchor="start">Enrollment records</text>
+<rect x="376" y="202" width="62" height="21" rx="10" fill="#FFFFFF" stroke="#475569" stroke-width="1"/>
+<text x="407.0" y="214.85" font-family="DejaVu Sans" font-size="10" fill="#475569" text-anchor="middle" font-weight="bold">external</text>
+<line x1="450" y1="234" x2="518" y2="234" stroke="#475569" stroke-width="1.5"/>
+<polygon points="518,234 509,237 509,230" fill="#475569" stroke="#475569" stroke-width="0.6"/>
+<rect x="468" y="216" width="32" height="16" rx="0" fill="#FFFFFF" stroke="none" stroke-width="0"/>
+<text x="472.0" y="226.6" font-family="DejaVu Sans" font-size="10" fill="#475569" text-anchor="start">FE-1</text>
+<rect x="150" y="330" width="300" height="88" rx="10" fill="#F1F5F9" stroke="#475569" stroke-width="1"/>
+<text x="166" y="361.18" font-family="DejaVu Sans" font-size="13" fill="#0F172A" text-anchor="start" font-weight="bold">AC-10 Examination System</text>
+<text x="166" y="385.46" font-family="DejaVu Sans" font-size="11" fill="#475569" text-anchor="start">Grades and attempts</text>
+<rect x="376" y="342" width="62" height="21" rx="10" fill="#FFFFFF" stroke="#475569" stroke-width="1"/>
+<text x="407.0" y="354.85" font-family="DejaVu Sans" font-size="10" fill="#475569" text-anchor="middle" font-weight="bold">external</text>
+<line x1="450" y1="374" x2="518" y2="374" stroke="#475569" stroke-width="1.5"/>
+<polygon points="518,374 509,377 509,370" fill="#475569" stroke="#475569" stroke-width="0.6"/>
+<rect x="468" y="356" width="32" height="16" rx="0" fill="#FFFFFF" stroke="none" stroke-width="0"/>
+<text x="472.0" y="366.6" font-family="DejaVu Sans" font-size="10" fill="#475569" text-anchor="start">FE-2</text>
+<rect x="150" y="470" width="300" height="88" rx="10" fill="#F1F5F9" stroke="#475569" stroke-width="1"/>
+<text x="166" y="501.18" font-family="DejaVu Sans" font-size="13" fill="#0F172A" text-anchor="start" font-weight="bold">AC-11 Attendance System</text>
+<text x="166" y="525.46" font-family="DejaVu Sans" font-size="11" fill="#475569" text-anchor="start">Session attendance</text>
+<rect x="376" y="482" width="62" height="21" rx="10" fill="#FFFFFF" stroke="#475569" stroke-width="1"/>
+<text x="407.0" y="494.85" font-family="DejaVu Sans" font-size="10" fill="#475569" text-anchor="middle" font-weight="bold">external</text>
+<line x1="450" y1="514" x2="518" y2="514" stroke="#475569" stroke-width="1.5"/>
+<polygon points="518,514 509,517 509,510" fill="#475569" stroke="#475569" stroke-width="0.6"/>
+<rect x="468" y="496" width="32" height="16" rx="0" fill="#FFFFFF" stroke="none" stroke-width="0"/>
+<text x="472.0" y="506.6" font-family="DejaVu Sans" font-size="10" fill="#475569" text-anchor="start">FE-3</text>
+<rect x="150" y="610" width="300" height="88" rx="10" fill="#F1F5F9" stroke="#475569" stroke-width="1"/>
+<text x="166" y="641.18" font-family="DejaVu Sans" font-size="13" fill="#0F172A" text-anchor="start" font-weight="bold">AC-12 Graduation Registry</text>
+<text x="166" y="665.46" font-family="DejaVu Sans" font-size="11" fill="#475569" text-anchor="start">Graduation and GPA</text>
+<rect x="376" y="622" width="62" height="21" rx="10" fill="#FFFFFF" stroke="#475569" stroke-width="1"/>
+<text x="407.0" y="634.85" font-family="DejaVu Sans" font-size="10" fill="#475569" text-anchor="middle" font-weight="bold">external</text>
+<line x1="450" y1="654" x2="518" y2="654" stroke="#475569" stroke-width="1.5"/>
+<polygon points="518,654 509,657 509,650" fill="#475569" stroke="#475569" stroke-width="0.6"/>
+<rect x="468" y="636" width="32" height="16" rx="0" fill="#FFFFFF" stroke="none" stroke-width="0"/>
+<text x="472.0" y="646.6" font-family="DejaVu Sans" font-size="10" fill="#475569" text-anchor="start">FE-4</text>
+<rect x="1300" y="165" width="300" height="88" rx="10" fill="#F1F5F9" stroke="#475569" stroke-width="1"/>
+<text x="1316" y="196.18" font-family="DejaVu Sans" font-size="13" fill="#0F172A" text-anchor="start" font-weight="bold">AC-01 Faculty Dean</text>
+<text x="1316" y="220.46" font-family="DejaVu Sans" font-size="11" fill="#475569" text-anchor="start">Institutional KPIs</text>
+<rect x="1526" y="177" width="62" height="21" rx="10" fill="#FFFFFF" stroke="#475569" stroke-width="1"/>
+<text x="1557.0" y="189.85" font-family="DejaVu Sans" font-size="10" fill="#475569" text-anchor="middle" font-weight="bold">actor</text>
+<line x1="1182" y1="209" x2="1298" y2="209" stroke="#475569" stroke-width="1.5"/>
+<polygon points="1298,209 1289,212 1289,205" fill="#475569" stroke="#475569" stroke-width="0.6"/>
+<rect x="1224" y="191" width="32" height="16" rx="0" fill="#FFFFFF" stroke="none" stroke-width="0"/>
+<text x="1228.0" y="201.6" font-family="DejaVu Sans" font-size="10" fill="#475569" text-anchor="start">FE-5</text>
+<rect x="1300" y="285" width="300" height="88" rx="10" fill="#F1F5F9" stroke="#475569" stroke-width="1"/>
+<text x="1316" y="316.18" font-family="DejaVu Sans" font-size="13" fill="#0F172A" text-anchor="start" font-weight="bold">AC-02 Department Head</text>
+<text x="1316" y="340.46" font-family="DejaVu Sans" font-size="11" fill="#475569" text-anchor="start">Course and cohort analysis</text>
+<rect x="1526" y="297" width="62" height="21" rx="10" fill="#FFFFFF" stroke="#475569" stroke-width="1"/>
+<text x="1557.0" y="309.85" font-family="DejaVu Sans" font-size="10" fill="#475569" text-anchor="middle" font-weight="bold">actor</text>
+<line x1="1182" y1="329" x2="1298" y2="329" stroke="#475569" stroke-width="1.5"/>
+<polygon points="1298,329 1289,332 1289,325" fill="#475569" stroke="#475569" stroke-width="0.6"/>
+<rect x="1224" y="311" width="32" height="16" rx="0" fill="#FFFFFF" stroke="none" stroke-width="0"/>
+<text x="1228.0" y="321.6" font-family="DejaVu Sans" font-size="10" fill="#475569" text-anchor="start">FE-6</text>
+<rect x="1300" y="405" width="300" height="88" rx="10" fill="#F1F5F9" stroke="#475569" stroke-width="1"/>
+<text x="1316" y="436.18" font-family="DejaVu Sans" font-size="13" fill="#0F172A" text-anchor="start" font-weight="bold">AC-03 Instructor</text>
+<text x="1316" y="460.46" font-family="DejaVu Sans" font-size="11" fill="#475569" text-anchor="start">Course outcomes</text>
+<rect x="1526" y="417" width="62" height="21" rx="10" fill="#FFFFFF" stroke="#475569" stroke-width="1"/>
+<text x="1557.0" y="429.85" font-family="DejaVu Sans" font-size="10" fill="#475569" text-anchor="middle" font-weight="bold">actor</text>
+<line x1="1182" y1="449" x2="1298" y2="449" stroke="#475569" stroke-width="1.5"/>
+<polygon points="1298,449 1289,452 1289,445" fill="#475569" stroke="#475569" stroke-width="0.6"/>
+<rect x="1224" y="431" width="32" height="16" rx="0" fill="#FFFFFF" stroke="none" stroke-width="0"/>
+<text x="1228.0" y="441.6" font-family="DejaVu Sans" font-size="10" fill="#475569" text-anchor="start">FE-7</text>
+<rect x="1300" y="525" width="300" height="88" rx="10" fill="#F1F5F9" stroke="#475569" stroke-width="1"/>
+<text x="1316" y="556.18" font-family="DejaVu Sans" font-size="13" fill="#0F172A" text-anchor="start" font-weight="bold">AC-05 Academic Advisor</text>
+<text x="1316" y="580.46" font-family="DejaVu Sans" font-size="11" fill="#475569" text-anchor="start">Student history</text>
+<rect x="1526" y="537" width="62" height="21" rx="10" fill="#FFFFFF" stroke="#475569" stroke-width="1"/>
+<text x="1557.0" y="549.85" font-family="DejaVu Sans" font-size="10" fill="#475569" text-anchor="middle" font-weight="bold">actor</text>
+<line x1="1182" y1="569" x2="1298" y2="569" stroke="#475569" stroke-width="1.5"/>
+<polygon points="1298,569 1289,572 1289,565" fill="#475569" stroke="#475569" stroke-width="0.6"/>
+<rect x="1224" y="551" width="32" height="16" rx="0" fill="#FFFFFF" stroke="none" stroke-width="0"/>
+<text x="1228.0" y="561.6" font-family="DejaVu Sans" font-size="10" fill="#475569" text-anchor="start">FE-8</text>
+<rect x="1300" y="645" width="300" height="88" rx="10" fill="#F1F5F9" stroke="#475569" stroke-width="1"/>
+<text x="1316" y="676.18" font-family="DejaVu Sans" font-size="13" fill="#0F172A" text-anchor="start" font-weight="bold">AC-06 QA Officer</text>
+<text x="1316" y="700.46" font-family="DejaVu Sans" font-size="11" fill="#475569" text-anchor="start">Quality scorecard</text>
+<rect x="1526" y="657" width="62" height="21" rx="10" fill="#FFFFFF" stroke="#475569" stroke-width="1"/>
+<text x="1557.0" y="669.85" font-family="DejaVu Sans" font-size="10" fill="#475569" text-anchor="middle" font-weight="bold">actor</text>
+<line x1="1182" y1="689" x2="1298" y2="689" stroke="#475569" stroke-width="1.5"/>
+<polygon points="1298,689 1289,692 1289,685" fill="#475569" stroke="#475569" stroke-width="0.6"/>
+<rect x="1224" y="671" width="32" height="16" rx="0" fill="#FFFFFF" stroke="none" stroke-width="0"/>
+<text x="1228.0" y="681.6" font-family="DejaVu Sans" font-size="10" fill="#475569" text-anchor="start">FE-9</text>
+<rect x="200" y="800" width="1300" height="118" rx="10" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="1"/>
+<text x="222" y="822.32" font-family="DejaVu Sans" font-size="12" fill="#0F172A" text-anchor="start" font-weight="bold">External interface catalogue</text>
+<text x="222" y="849.46" font-family="DejaVu Sans" font-size="11" fill="#1F6FEB" text-anchor="start" font-weight="bold">FE-1 / FE-5</text>
+<text x="340" y="849.46" font-family="DejaVu Sans" font-size="11" fill="#475569" text-anchor="start">batch enrollment and registration records in, KPI summaries out</text>
+<text x="872" y="849.46" font-family="DejaVu Sans" font-size="11" fill="#1F6FEB" text-anchor="start" font-weight="bold">FE-2 / FE-6</text>
+<text x="990" y="849.46" font-family="DejaVu Sans" font-size="11" fill="#475569" text-anchor="start">exam results and attempts in, department and course comparisons out</text>
+<text x="222" y="881.46" font-family="DejaVu Sans" font-size="11" fill="#1F6FEB" text-anchor="start" font-weight="bold">FE-3 / FE-7</text>
+<text x="340" y="881.46" font-family="DejaVu Sans" font-size="11" fill="#475569" text-anchor="start">session attendance records in, course outcome and engagement metrics out</text>
+<text x="872" y="881.46" font-family="DejaVu Sans" font-size="11" fill="#1F6FEB" text-anchor="start" font-weight="bold">FE-4 / FE-9</text>
+<text x="990" y="881.46" font-family="DejaVu Sans" font-size="11" fill="#475569" text-anchor="start">graduation registry in, quality scorecard and lineage documentation out</text>
+</svg>

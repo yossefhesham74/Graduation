@@ -1,0 +1,101 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1720" height="1120" viewBox="0 0 1720 1120" font-family="DejaVu Sans, Arial, sans-serif">
+<rect width="1720" height="1120" fill="#FFFFFF"/>
+<defs><marker id="arrow" markerWidth="10" markerHeight="8" refX="9" refY="4" orient="auto" markerUnits="strokeWidth"><path d="M0,0 L10,4 L0,8 z" fill="#334155"/></marker><marker id="arrow-blue" markerWidth="10" markerHeight="8" refX="9" refY="4" orient="auto" markerUnits="strokeWidth"><path d="M0,0 L10,4 L0,8 z" fill="#1F6FEB"/></marker><marker id="arrow-gray" markerWidth="10" markerHeight="8" refX="9" refY="4" orient="auto" markerUnits="strokeWidth"><path d="M0,0 L10,4 L0,8 z" fill="#94A3B8"/></marker><marker id="diamond" markerWidth="12" markerHeight="12" refX="11" refY="6" orient="auto" markerUnits="strokeWidth"><path d="M0,6 L6,1 L12,6 L6,11 z" fill="#FFFFFF" stroke="#334155" stroke-width="1.2"/></marker><marker id="diamond-fill" markerWidth="12" markerHeight="12" refX="11" refY="6" orient="auto" markerUnits="strokeWidth"><path d="M0,6 L6,1 L12,6 L6,11 z" fill="#334155"/></marker><marker id="open-arrow" markerWidth="12" markerHeight="12" refX="10" refY="6" orient="auto" markerUnits="strokeWidth"><path d="M1,1 L10,6 L1,11" fill="none" stroke="#334155" stroke-width="1.4"/></marker></defs>
+<rect x="0" y="0" width="1720" height="74" rx="0" fill="#F1F5F9" stroke="none" stroke-width="0"/>
+<rect x="0" y="74" width="1720" height="2" rx="0" fill="#1F6FEB" stroke="none" stroke-width="0"/>
+<text x="40" y="44.92" font-family="DejaVu Sans" font-size="22" fill="#0F172A" text-anchor="start" font-weight="bold">State Machine Diagram</text>
+<text x="40" y="66.32" font-family="DejaVu Sans" font-size="12" fill="#475569" text-anchor="start">Lifecycle of a pipeline run and of an SCD type 2 student version</text>
+<text x="880" y="111.18" font-family="DejaVu Sans" font-size="13" fill="#0F172A" text-anchor="middle" font-weight="bold">Pipeline run lifecycle</text>
+<circle cx="95" cy="232" r="12" fill="#0F172A" stroke="#0F172A" stroke-width="1.5"/>
+<rect x="180" y="205" width="200" height="58" rx="12" fill="#F1F5F9" stroke="#475569" stroke-width="2"/>
+<text x="280.0" y="228.32" font-family="DejaVu Sans" font-size="12" fill="#0F172A" text-anchor="middle" font-weight="bold">Idle</text>
+<text x="280.0" y="247.6" font-family="DejaVu Sans" font-size="10" fill="#475569" text-anchor="middle">no active run</text>
+<rect x="470" y="205" width="200" height="58" rx="12" fill="#E8F1FB" stroke="#1F6FEB" stroke-width="2"/>
+<text x="570.0" y="228.32" font-family="DejaVu Sans" font-size="12" fill="#0F172A" text-anchor="middle" font-weight="bold">Extracting</text>
+<text x="570.0" y="247.6" font-family="DejaVu Sans" font-size="10" fill="#475569" text-anchor="middle">staging truncated</text>
+<rect x="760" y="205" width="200" height="58" rx="12" fill="#E6F4F1" stroke="#0F766E" stroke-width="2"/>
+<text x="860.0" y="228.32" font-family="DejaVu Sans" font-size="12" fill="#0F172A" text-anchor="middle" font-weight="bold">Transforming</text>
+<text x="860.0" y="247.6" font-family="DejaVu Sans" font-size="10" fill="#475569" text-anchor="middle">validate and reject</text>
+<rect x="1050" y="205" width="200" height="58" rx="12" fill="#F1EBFB" stroke="#6D28D9" stroke-width="2"/>
+<text x="1150.0" y="228.32" font-family="DejaVu Sans" font-size="12" fill="#0F172A" text-anchor="middle" font-weight="bold">Loading</text>
+<text x="1150.0" y="247.6" font-family="DejaVu Sans" font-size="10" fill="#475569" text-anchor="middle">dimensions then facts</text>
+<rect x="1340" y="205" width="220" height="58" rx="12" fill="#FEF3E2" stroke="#B45309" stroke-width="2"/>
+<text x="1450.0" y="228.32" font-family="DejaVu Sans" font-size="12" fill="#0F172A" text-anchor="middle" font-weight="bold">Checking</text>
+<text x="1450.0" y="247.6" font-family="DejaVu Sans" font-size="10" fill="#475569" text-anchor="middle">quality suite running</text>
+<rect x="1050" y="400" width="200" height="58" rx="12" fill="#E8F5EC" stroke="#15803D" stroke-width="2"/>
+<text x="1150.0" y="423.32" font-family="DejaVu Sans" font-size="12" fill="#0F172A" text-anchor="middle" font-weight="bold">Succeeded</text>
+<text x="1150.0" y="442.6" font-family="DejaVu Sans" font-size="10" fill="#475569" text-anchor="middle">committed and audited</text>
+<rect x="760" y="400" width="200" height="58" rx="12" fill="#FCE8ED" stroke="#BE123C" stroke-width="2"/>
+<text x="860.0" y="423.32" font-family="DejaVu Sans" font-size="12" fill="#0F172A" text-anchor="middle" font-weight="bold">Failed</text>
+<text x="860.0" y="442.6" font-family="DejaVu Sans" font-size="10" fill="#475569" text-anchor="middle">run marked failed</text>
+<rect x="470" y="400" width="200" height="58" rx="12" fill="#FEF3E2" stroke="#B45309" stroke-width="2"/>
+<text x="570.0" y="423.32" font-family="DejaVu Sans" font-size="12" fill="#0F172A" text-anchor="middle" font-weight="bold">Quarantined</text>
+<text x="570.0" y="442.6" font-family="DejaVu Sans" font-size="10" fill="#475569" text-anchor="middle">rows held in staging</text>
+<line x1="107" y1="232" x2="180" y2="232" stroke="#475569" stroke-width="1.6"/>
+<polygon points="180,232 171,235 171,228" fill="#475569" stroke="#475569" stroke-width="0.6"/>
+<line x1="380" y1="234" x2="470" y2="234" stroke="#334155" stroke-width="1.6"/>
+<polygon points="470,234 461,237 461,230" fill="#334155" stroke="#334155" stroke-width="0.6"/>
+<text x="425.0" y="222.6" font-family="DejaVu Sans" font-size="10" fill="#334155" text-anchor="middle" font-weight="bold">trigger</text>
+<line x1="670" y1="234" x2="760" y2="234" stroke="#334155" stroke-width="1.6"/>
+<polygon points="760,234 751,237 751,230" fill="#334155" stroke="#334155" stroke-width="0.6"/>
+<text x="715.0" y="222.6" font-family="DejaVu Sans" font-size="10" fill="#334155" text-anchor="middle" font-weight="bold">rows cast</text>
+<line x1="960" y1="234" x2="1050" y2="234" stroke="#334155" stroke-width="1.6"/>
+<polygon points="1050,234 1041,237 1041,230" fill="#334155" stroke="#334155" stroke-width="0.6"/>
+<text x="1005.0" y="222.6" font-family="DejaVu Sans" font-size="10" fill="#334155" text-anchor="middle" font-weight="bold">keys resolved</text>
+<line x1="1250" y1="234" x2="1340" y2="234" stroke="#334155" stroke-width="1.6"/>
+<polygon points="1340,234 1331,237 1331,230" fill="#334155" stroke="#334155" stroke-width="0.6"/>
+<text x="1295.0" y="222.6" font-family="DejaVu Sans" font-size="10" fill="#334155" text-anchor="middle" font-weight="bold">facts loaded</text>
+<polyline points="1450,263 1450,452 1252,452" fill="none" stroke="#15803D" stroke-width="1.6"/>
+<polygon points="1252,452 1260,448 1260,455" fill="#15803D" stroke="#15803D" stroke-width="0.6"/>
+<text x="1450" y="380.6" font-family="DejaVu Sans" font-size="10" fill="#15803D" text-anchor="middle" font-weight="bold">no blocking failure</text>
+<polyline points="1390,263 1390,380 942,380 942,400" fill="none" stroke="#BE123C" stroke-width="1.6" stroke-dasharray="7,5"/>
+<polygon points="942,400 938,391 945,391" fill="#BE123C" stroke="#BE123C" stroke-width="0.6"/>
+<text x="1390" y="330.6" font-family="DejaVu Sans" font-size="10" fill="#BE123C" text-anchor="middle" font-weight="bold">blocking check</text>
+<line x1="1150" y1="263" x2="1150" y2="400" stroke="#BE123C" stroke-width="1.6"/>
+<polygon points="1150,400 1146,391 1153,391" fill="#BE123C" stroke="#BE123C" stroke-width="0.6"/>
+<text x="1150" y="348.6" font-family="DejaVu Sans" font-size="10" fill="#BE123C" text-anchor="middle" font-weight="bold">rule failure</text>
+<polyline points="800,263 800,376 570,376 570,400" fill="none" stroke="#B45309" stroke-width="1.6"/>
+<polygon points="570,400 566,391 573,391" fill="#B45309" stroke="#B45309" stroke-width="0.6"/>
+<text x="690" y="366.6" font-family="DejaVu Sans" font-size="10" fill="#B45309" text-anchor="middle" font-weight="bold">rejected rows</text>
+<polyline points="860,458 860,522 300,522 300,263" fill="none" stroke="#475569" stroke-width="1.6" stroke-dasharray="7,5"/>
+<polygon points="300,263 303,271 296,271" fill="#475569" stroke="#475569" stroke-width="0.6"/>
+<text x="580" y="550.6" font-family="DejaVu Sans" font-size="10" fill="#475569" text-anchor="middle" font-weight="bold">operator retry</text>
+<line x1="1150" y1="458" x2="1150" y2="500" stroke="#0F172A" stroke-width="1.6"/>
+<circle cx="1150" cy="516" r="15" fill="#FFFFFF" stroke="#0F172A" stroke-width="1.8"/>
+<circle cx="1150" cy="516" r="9" fill="#0F172A" stroke="#0F172A" stroke-width="1.5"/>
+<line x1="60" y1="590" x2="1660" y2="590" stroke="#CBD5E1" stroke-width="1.2" stroke-dasharray="6,5"/>
+<text x="860" y="617.18" font-family="DejaVu Sans" font-size="13" fill="#0F172A" text-anchor="middle" font-weight="bold">Student version lifecycle (dim_student, SCD type 2)</text>
+<circle cx="95" cy="740" r="12" fill="#0F172A" stroke="#0F172A" stroke-width="1.5"/>
+<rect x="180" y="713" width="240" height="58" rx="12" fill="#E8F1FB" stroke="#1F6FEB" stroke-width="2"/>
+<text x="300.0" y="736.32" font-family="DejaVu Sans" font-size="12" fill="#0F172A" text-anchor="middle" font-weight="bold">Initial version</text>
+<text x="300.0" y="755.6" font-family="DejaVu Sans" font-size="10" fill="#475569" text-anchor="middle">valid_from = first snapshot</text>
+<rect x="560" y="713" width="250" height="58" rx="12" fill="#E8F5EC" stroke="#15803D" stroke-width="2"/>
+<text x="685.0" y="736.32" font-family="DejaVu Sans" font-size="12" fill="#0F172A" text-anchor="middle" font-weight="bold">Current version</text>
+<text x="685.0" y="755.6" font-family="DejaVu Sans" font-size="10" fill="#475569" text-anchor="middle">is_current = 1, valid_to open</text>
+<rect x="980" y="713" width="250" height="58" rx="12" fill="#F1F5F9" stroke="#475569" stroke-width="2"/>
+<text x="1105.0" y="736.32" font-family="DejaVu Sans" font-size="12" fill="#0F172A" text-anchor="middle" font-weight="bold">Closed version</text>
+<text x="1105.0" y="755.6" font-family="DejaVu Sans" font-size="10" fill="#475569" text-anchor="middle">is_current = 0, valid_to set</text>
+<rect x="560" y="870" width="250" height="58" rx="12" fill="#F1EBFB" stroke="#6D28D9" stroke-width="2"/>
+<text x="685.0" y="893.32" font-family="DejaVu Sans" font-size="12" fill="#0F172A" text-anchor="middle" font-weight="bold">Archived student</text>
+<text x="685.0" y="912.6" font-family="DejaVu Sans" font-size="10" fill="#475569" text-anchor="middle">status Graduated</text>
+<line x1="107" y1="740" x2="180" y2="740" stroke="#475569" stroke-width="1.6"/>
+<polygon points="180,740 171,743 171,736" fill="#475569" stroke="#475569" stroke-width="0.6"/>
+<line x1="420" y1="742" x2="560" y2="742" stroke="#334155" stroke-width="1.6"/>
+<polygon points="560,742 551,745 551,738" fill="#334155" stroke="#334155" stroke-width="0.6"/>
+<text x="490.0" y="730.6" font-family="DejaVu Sans" font-size="10" fill="#334155" text-anchor="middle" font-weight="bold">enrol and snapshot</text>
+<polyline points="930,713 930,684 1080,684 1080,713" fill="none" stroke="#475569" stroke-width="1.6"/>
+<polygon points="1080,713 1076,704 1083,704" fill="#475569" stroke="#475569" stroke-width="0.6"/>
+<text x="1005" y="676.6" font-family="DejaVu Sans" font-size="10" fill="#475569" text-anchor="middle" font-weight="bold">superseded</text>
+<polyline points="685,771 685,870" fill="none" stroke="#6D28D9" stroke-width="1.6"/>
+<polygon points="685,870 681,861 688,861" fill="#6D28D9" stroke="#6D28D9" stroke-width="0.6"/>
+<text x="685" y="838.6" font-family="DejaVu Sans" font-size="10" fill="#6D28D9" text-anchor="middle" font-weight="bold">graduates</text>
+<polyline points="810,771 810,960 1210,960 1210,771" fill="none" stroke="#BE123C" stroke-width="1.6" stroke-dasharray="7,5"/>
+<polygon points="1210,771 1213,779 1206,779" fill="#BE123C" stroke="#BE123C" stroke-width="0.6"/>
+<text x="1010" y="834.6" font-family="DejaVu Sans" font-size="10" fill="#BE123C" text-anchor="middle" font-weight="bold">attribute change opens a new current version</text>
+<line x1="1105" y1="771" x2="1105" y2="1010" stroke="#0F172A" stroke-width="1.5"/>
+<circle cx="1105" cy="1026" r="15" fill="#FFFFFF" stroke="#0F172A" stroke-width="1.8"/>
+<circle cx="1105" cy="1026" r="9" fill="#0F172A" stroke="#0F172A" stroke-width="1.5"/>
+<rect x="40" y="1046" width="1240" height="54" rx="8" fill="#F1F5F9" stroke="#CBD5E1" stroke-width="1"/>
+<text x="62" y="1067.46" font-family="DejaVu Sans" font-size="11" fill="#0F172A" text-anchor="start" font-weight="bold">Transition notes</text>
+<text x="62" y="1084.6" font-family="DejaVu Sans" font-size="10" fill="#475569" text-anchor="start">Retry and rerun restart Extracting after staging is truncated.   SCD2 windows are half open so every fact date maps to exactly one version.</text>
+</svg>
