@@ -18,6 +18,14 @@ npm run etl       # run the pipeline once from the terminal
 npm run rebuild   # regenerate the source layer and reload the warehouse
 ```
 
+## Presentation
+
+`docs/University-Analytics-Data-Warehouse.pptx` is a 15 slide deck covering context, architecture, the dimensional model, the ETL pipeline, SCD type 2, the OLAP engine, data quality, findings and the demo. Every figure is read from the running warehouse and each slide carries speaker notes. Regenerate it with:
+
+```bash
+python3 scripts/build_deck.py
+```
+
 ## Architecture
 
 | Layer | Tables | Purpose |
