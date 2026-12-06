@@ -1,0 +1,20 @@
+{
+  "name": "university-analytics-warehouse",
+  "version": "1.0.0",
+  "description": "University Analytics Data Warehouse with star schema, ETL pipeline, OLAP engine and dashboards",
+  "main": "server/index.js",
+  "scripts": {
+    "start": "node server/index.js",
+    "dev": "node server/index.js",
+    "etl": "node scripts/etl-once.js",
+    "rebuild": "node scripts/rebuild.js"
+  },
+  "engines": {
+    "node": ">=18"
+  },
+  "license": "MIT",
+  "dependencies": {
+    "express": "^4.22.3",
+    "sql.js": "^1.17.0"
+  }
+}
