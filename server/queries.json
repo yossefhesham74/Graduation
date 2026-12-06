@@ -1,0 +1,92 @@
+[
+  {
+    "id": "q1",
+    "title": "Pass rate by department",
+    "question": "Which department struggles the most with pass rates?",
+    "sql": "SELECT d.department_name, COUNT(*) AS exams, ROUND(AVG(g.score), 2) AS avg_score, ROUND(AVG(g.passed) * 100, 2) AS pass_rate\nFROM fact_grade g\nJOIN dim_department d ON d.department_key = g.department_key\nGROUP BY d.department_name\nORDER BY pass_rate ASC"
+  },
+  {
+    "id": "q2",
+    "title": "Semester performance trend",
+    "question": "Is academic performance improving term over term?",
+    "sql": "SELECT t.term_name, COUNT(*) AS exams, ROUND(AVG(g.score), 2) AS avg_score, ROUND(AVG(g.passed) * 100, 2) AS pass_rate\nFROM fact_grade g\nJOIN dim_term t ON t.term_key = g.term_key\nGROUP BY t.term_name, t.start_date\nORDER BY t.start_date"
+  },
+  {
+    "id": "q3",
+    "title": "Attendance impact on results",
+    "question": "Do students who attend more score higher?",
+    "sql": "SELECT CASE WHEN e.attendance_rate < 0.5 THEN 'Below 50%' WHEN e.attendance_rate < 0.75 THEN '50% to 74%' ELSE '75% and above' END AS attendance_band,\n  COUNT(*) AS exams, ROUND(AVG(g.score), 2) AS avg_score, ROUND(AVG(g.passed) * 100, 2) AS pass_rate\nFROM fact_enrollment e\nJOIN fact_grade g ON g.student_key = e.student_key AND g.course_key = e.course_key AND g.term_key = e.term_key\nGROUP BY attendance_band\nORDER BY avg_score"
+  },
+  {
+    "id": "q4",
+    "title": "Courses with the lowest pass rate",
+    "question": "Which courses need curriculum review?",
+    "sql": "SELECT c.course_name, d.department_name, c.credit_hours, COUNT(*) AS exams, ROUND(AVG(g.score), 2) AS avg_score, ROUND(AVG(g.passed) * 100, 2) AS pass_rate\nFROM fact_grade g\nJOIN dim_course c ON c.course_key = g.course_key\nJOIN dim_department d ON d.department_key = g.department_key\nGROUP BY c.course_name, d.department_name, c.credit_hours\nHAVING COUNT(*) > 30\nORDER BY pass_rate ASC\nLIMIT 10"
+  },
+  {
+    "id": "q5",
+    "title": "Graduation outcomes by department",
+    "question": "Which department graduates students fastest and with best GPA?",
+    "sql": "SELECT d.department_name, COUNT(*) AS graduates, ROUND(AVG(f.final_gpa), 2) AS avg_gpa, ROUND(AVG(f.years_to_graduate), 2) AS avg_years, SUM(f.honor_flag) AS honors\nFROM fact_graduation f\nJOIN dim_department d ON d.department_key = f.department_key\nGROUP BY d.department_name\nORDER BY avg_gpa DESC"
+  },
+  {
+    "id": "q6",
+    "title": "Scholarship cohort performance",
+    "question": "Does the scholarship program deliver better outcomes?",
+    "sql": "SELECT CASE s.scholarship WHEN 'Yes' THEN 'Scholarship' ELSE 'Regular' END AS cohort, COUNT(DISTINCT s.student_key) AS students, ROUND(AVG(g.score), 2) AS avg_score, ROUND(AVG(g.passed) * 100, 2) AS pass_rate\nFROM fact_grade g\nJOIN dim_student s ON s.student_key = g.student_key\nGROUP BY cohort"
+  },
+  {
+    "id": "q7",
+    "title": "Level difficulty profile",
+    "question": "At which student level do results drop?",
+    "sql": "SELECT s.level, COUNT(*) AS exams, ROUND(AVG(g.score), 2) AS avg_score, ROUND(AVG(g.passed) * 100, 2) AS pass_rate\nFROM fact_grade g\nJOIN dim_student s ON s.student_key = g.student_key\nGROUP BY s.level\nORDER BY s.level"
+  },
+  {
+    "id": "q8",
+    "title": "Instructor performance league",
+    "question": "Which instructors produce the strongest results?",
+    "sql": "SELECT i.full_name, i.title, COUNT(*) AS exams, ROUND(AVG(g.score), 2) AS avg_score, ROUND(AVG(g.passed) * 100, 2) AS pass_rate\nFROM fact_grade g\nJOIN dim_instructor i ON i.instructor_key = g.instructor_key\nGROUP BY i.full_name, i.title\nHAVING COUNT(*) > 20\nORDER BY avg_score DESC\nLIMIT 10"
+  },
+  {
+    "id": "q9",
+    "title": "Governorate recruitment mix",
+    "question": "Where do our students come from and how do they perform?",
+    "sql": "SELECT s.governorate, COUNT(DISTINCT s.student_key) AS students, ROUND(AVG(g.score), 2) AS avg_score, ROUND(AVG(g.passed) * 100, 2) AS pass_rate\nFROM fact_grade g\nJOIN dim_student s ON s.student_key = g.student_key\nGROUP BY s.governorate\nORDER BY students DESC"
+  },
+  {
+    "id": "q10",
+    "title": "SCD2 history audit",
+    "question": "Which students changed city, level or status over time?",
+    "sql": "SELECT student_code, COUNT(*) AS versions, MIN(valid_from) AS first_version, MAX(valid_from) AS latest_version\nFROM dim_student\nGROUP BY student_code\nHAVING COUNT(*) > 1\nORDER BY versions DESC, student_code\nLIMIT 25"
+  },
+  {
+    "id": "q11",
+    "title": "Repeat exam load",
+    "question": "How much capacity is consumed by repeat attempts?",
+    "sql": "SELECT t.term_name, SUM(CASE WHEN g.attempt_no > 1 THEN 1 ELSE 0 END) AS repeats, COUNT(*) AS exams, ROUND(100.0 * SUM(CASE WHEN g.attempt_no > 1 THEN 1 ELSE 0 END) / COUNT(*), 2) AS repeat_rate\nFROM fact_grade g\nJOIN dim_term t ON t.term_key = g.term_key\nGROUP BY t.term_name, t.start_date\nORDER BY t.start_date"
+  },
+  {
+    "id": "q12",
+    "title": "Course load versus outcome",
+    "question": "Do heavier courses perform worse?",
+    "sql": "SELECT c.credit_hours, COUNT(*) AS exams, ROUND(AVG(g.score), 2) AS avg_score, ROUND(AVG(g.passed) * 100, 2) AS pass_rate\nFROM fact_grade g\nJOIN dim_course c ON c.course_key = g.course_key\nGROUP BY c.credit_hours\nORDER BY c.credit_hours"
+  },
+  {
+    "id": "q13",
+    "title": "Quarterly examination volume",
+    "question": "How is the exam workload distributed across the calendar?",
+    "sql": "SELECT d.year, d.quarter, COUNT(*) AS exams, ROUND(AVG(g.score), 2) AS avg_score\nFROM fact_grade g\nJOIN dim_date d ON d.date_key = g.date_key\nGROUP BY d.year, d.quarter\nORDER BY d.year, d.quarter"
+  },
+  {
+    "id": "q14",
+    "title": "Grade distribution",
+    "question": "How are letter grades distributed across the university?",
+    "sql": "SELECT s.letter, s.classification, COUNT(*) AS exams, ROUND(100.0 * COUNT(*) / (SELECT COUNT(*) FROM fact_grade), 2) AS share\nFROM fact_grade g\nJOIN dim_grade_scale s ON s.grade_key = g.grade_letter_key\nGROUP BY s.letter, s.classification, s.min_score\nORDER BY s.min_score DESC"
+  },
+  {
+    "id": "q15",
+    "title": "Department efficiency scorecard",
+    "question": "Which departments convert enrollments into passes efficiently?",
+    "sql": "SELECT d.department_name,\n  (SELECT COUNT(*) FROM fact_enrollment e WHERE e.department_key = d.department_key) AS enrollments,\n  (SELECT ROUND(AVG(passed) * 100, 1) FROM fact_grade g WHERE g.department_key = d.department_key) AS pass_rate,\n  (SELECT ROUND(AVG(attendance_rate) * 100, 1) FROM fact_enrollment e WHERE e.department_key = d.department_key) AS attendance_rate\nFROM dim_department d\nORDER BY pass_rate DESC"
+  }
+]

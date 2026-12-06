@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>University Analytics Warehouse</title>
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet" />
+<link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+<div class="app-shell">
+  <aside class="sidebar">
+    <div class="brand">
+      <div class="brand-mark">UA</div>
+      <div class="brand-text">
+        <strong>University Analytics</strong>
+        <span>Data Warehouse</span>
+      </div>
+    </div>
+    <nav class="nav-group" id="main-nav">
+      <div class="nav-label">Analytics</div>
+      <a class="nav-item" data-route="overview"><span class="nav-icon">◧</span> Executive Overview</a>
+      <a class="nav-item" data-route="olap"><span class="nav-icon">◫</span> OLAP Explorer</a>
+      <a class="nav-item" data-route="insights"><span class="nav-icon">◈</span> Insights &amp; Findings</a>
+      <div class="nav-label">Warehouse</div>
+      <a class="nav-item" data-route="model"><span class="nav-icon">▤</span> Schema &amp; Bus Matrix</a>
+      <a class="nav-item" data-route="etl"><span class="nav-icon">↻</span> ETL Pipeline</a>
+      <a class="nav-item" data-route="quality"><span class="nav-icon">✓</span> Data Quality</a>
+      <div class="nav-label">Data Access</div>
+      <a class="nav-item" data-route="students"><span class="nav-icon">◉</span> Student 360</a>
+      <a class="nav-item" data-route="sql"><span class="nav-icon">⌘</span> SQL Workbench</a>
+    </nav>
+    <div class="sidebar-footer">
+      <strong id="footer-status">Warehouse online</strong>
+      <span id="footer-meta">Loading warehouse metadata…</span>
+    </div>
+  </aside>
+  <main class="main">
+    <div class="topbar">
+      <div class="page-title">
+        <h1 id="page-heading">Executive Overview</h1>
+        <p id="page-subtitle">University performance across every semester, department and course.</p>
+      </div>
+      <div class="topbar-actions">
+        <span class="pill"><span class="dot" id="health-dot"></span><span id="health-text">Warehouse ready</span></span>
+        <span class="pill" id="last-load-pill">Last load —</span>
+        <button class="btn" id="run-etl-btn">Run ETL Now</button>
+      </div>
+    </div>
+    <div id="view"></div>
+    <div class="footer-note">
+      <span>University Analytics Data Warehouse · Star schema · Kimball dimensional modelling</span>
+      <span id="footer-clock"></span>
+    </div>
+  </main>
+</div>
+<div id="modal-root"></div>
+<div id="toast-root"></div>
+<script src="js/charts.js"></script>
+<script src="js/api.js"></script>
+<script src="js/app.js"></script>
+<script src="js/pages/overview.js"></script>
+<script src="js/pages/olap.js"></script>
+<script src="js/pages/insights.js"></script>
+<script src="js/pages/model.js"></script>
+<script src="js/pages/etl.js"></script>
+<script src="js/pages/quality.js"></script>
+<script src="js/pages/students.js"></script>
+<script src="js/pages/sql.js"></script>
+</body>
+</html>
